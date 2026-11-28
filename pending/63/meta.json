@@ -1,0 +1,25 @@
+{
+  "id": "goth-rosed",
+  "type": "theme",
+  "name": "goth_rosed",
+  "description": "gothic roses, kanged from pinterest",
+  "tags": [
+    "rose",
+    "bones"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "cornelius-wizard",
+    "id": 362336128
+  },
+  "issues": [
+    63
+  ],
+  "createdAt": "2026-11-28T13:14:01.741Z",
+  "updatedAt": "2026-11-28T13:14:01.741Z",
+  "previews": [
+    "preview.png"
+  ]
+}

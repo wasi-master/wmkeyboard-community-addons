@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC0-1.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true,
+      "detail": "Read from the attached zip."
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`goth-rosed`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "goth-rosed",
+  "isUpdate": false,
+  "name": "goth_rosed",
+  "description": "gothic roses, kanged from pinterest",
+  "tags": [
+    "rose",
+    "bones"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "cornelius-wizard",
+    "id": 362336128
+  },
+  "issue": 63
+}

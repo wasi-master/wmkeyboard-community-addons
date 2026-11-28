@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #63",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/63"
+  },
+  "addons": [
+    {
+      "id": "goth-rosed",
+      "type": "theme",
+      "name": "goth_rosed",
+      "version": "1.0.0",
+      "author": "cornelius-wizard",
+      "description": "gothic roses, kanged from pinterest",
+      "tags": [
+        "rose",
+        "bones"
+      ],
+      "path": "theme.wmtheme.json",
+      "sha256": "eacfaa092ee42fc6edb511a7cedf0c1e503ff6bee35d868f2f269b36dc8a2d0d",
+      "sizeBytes": 2968635,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}
