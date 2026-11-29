@@ -1,0 +1,26 @@
+{
+  "id": "typewise-hexxed",
+  "type": "layout",
+  "name": "typewise hexxed",
+  "description": "for hex loving typewise sissy's",
+  "tags": [
+    "typewise",
+    "hex"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "kochurmatha-cpu",
+    "id": 238144562
+  },
+  "issues": [
+    64
+  ],
+  "createdAt": "2026-11-29T06:46:51.566Z",
+  "updatedAt": "2026-11-29T06:46:51.566Z",
+  "previews": [
+    "preview.png",
+    "preview-dark.png"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC0-1.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`typewise-hexxed`"
+    }
+  ],
+  "warnings": [
+    "The layout named a theme from your phone; that link was removed, so it uses whichever theme the person installing it has."
+  ],
+  "type": "layout",
+  "id": "typewise-hexxed",
+  "isUpdate": false,
+  "name": "typewise hexxed",
+  "description": "for hex loving typewise sissy's",
+  "tags": [
+    "typewise",
+    "hex"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "kochurmatha-cpu",
+    "id": 238144562
+  },
+  "issue": 64
+}
