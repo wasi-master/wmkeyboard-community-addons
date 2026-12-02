@@ -83,6 +83,7 @@ export function metaFor(s: Summary, previews: string[], now: string, previous?: 
 		createdAt: previous?.createdAt ?? now,
 		updatedAt: now,
 		previews,
+		...(s.langId ? { langId: s.langId } : {}),
 	};
 }
 

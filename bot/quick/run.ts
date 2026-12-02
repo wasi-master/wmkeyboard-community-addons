@@ -7,7 +7,8 @@
  * parse job), OUT_DIR. Writes OUT_DIR/report.json {ok, problems, notes, images}
  * and OUT_DIR/<id>.png (layouts also <id>-dark.png; icon packs a sheet of
  * their icons on a light and a dark board, sticker packs the store's grid;
- * sound and snippet packs nothing). Run `node build.mjs` first.
+ * sound, snippet and vocabulary packs nothing, though a vocabulary pack's
+ * first cards go in the notes). Run `node build.mjs` first.
  *
  * For the types that came after themes and layouts, a reader's remark only
  * fails the pass when it says the app would refuse the file; the rest (a slot
@@ -51,6 +52,7 @@ interface Readers {
 	readSoundPack(bytes: Uint8Array): { problems: string[] };
 	readStickerPack(bytes: Uint8Array): { problems: string[]; stickers: unknown[] };
 	readIconPack(bytes: Uint8Array, known: ReadonlySet<string>): { problems: string[]; icons: { known: boolean }[] };
+	readVocabulary(bytes: Uint8Array, name: string, maxWords?: number): Promise<{ words: { word: string; pos: string[]; senses: string[] }[]; total: number; problems: string[] }>;
 	decodeManifestObject(raw: unknown): { manifest: { addons: { id: string }[] }; dropped: { reason: string }[] };
 	ICON_SLOT_IDS: ReadonlySet<string>;
 }
@@ -115,6 +117,15 @@ async function main() {
 				sort(read.problems);
 				if (!read.icons.some((i) => i.known)) problems.push('No icon in the pack is for a slot WM Keyboard has, so the app would install nothing.');
 				shots.push({ kind: 'pack', type, file: `${id}.png` });
+				break;
+			}
+			case 'vocabulary': {
+				const read = await readers.readVocabulary(raw, TYPES.vocabulary.file, 5);
+				sort(read.problems);
+				if (!read.total) problems.push('The pack holds no words.');
+				// Nothing to draw, so the first cards stand in for a preview.
+				const cards = read.words.map((w) => `${w.word}${w.pos[0] ? ` (${w.pos[0]})` : ''}${w.senses[0] ? `: ${w.senses[0].slice(0, 80)}` : ''}`);
+				if (cards.length) notes.push(`${read.total} words. The first: ${cards.join('; ')}.`);
 				break;
 			}
 		}
@@ -183,7 +194,7 @@ async function main() {
 		}
 	}
 
-	// Sound and snippet packs draw nothing; every other type has to have drawn.
+	// Sound, snippet and vocabulary packs draw nothing; every other type has to have drawn.
 	const report = { ok: problems.length === 0 && images.length === shots.length, problems, notes, images };
 	writeFileSync(join(out, 'report.json'), JSON.stringify(report, null, 2) + '\n');
 	console.log(JSON.stringify(report));

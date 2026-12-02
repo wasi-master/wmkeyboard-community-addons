@@ -16,7 +16,7 @@ export const PENDING_REPO_ID = `${REPO_ID}.pending`;
 
 export const REPO_NAME = 'WM Keyboard Community';
 export const REPO_DESCRIPTION =
-	'Themes, layouts, icon packs, sticker packs, sound packs, snippets and plugins made by WM Keyboard users, submitted through GitHub issues and checked by a bot before a maintainer publishes them.';
+	'Themes, layouts, icon packs, sticker packs, sound packs, snippets, plugins and vocabulary packs made by WM Keyboard users, submitted through GitHub issues and checked by a bot before a maintainer publishes them.';
 export const DEFAULT_REPO_SLUG = 'wasi-master/wmkeyboard-community-addons';
 export const SCHEMA_URL =
 	'https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json';
@@ -34,7 +34,7 @@ export const PENDING_BRANCH = 'pending';
 /** The prefix of an encoded payload; the digit is the encoding version. */
 export const PAYLOAD_PREFIX = 'wmkb:1:';
 
-/** The licences the forms for pictures, layouts and text offer. */
+/** The licences the forms for pictures, layouts, text and word lists offer. */
 export const LICENSES = ['CC0-1.0', 'CC-BY-4.0', 'CC-BY-SA-4.0'] as const;
 
 /**
@@ -68,7 +68,7 @@ export function licensesFor(type: AddonType | null): readonly License[] {
  * list them. New types go on the end, so a published manifest keeps its bytes.
  * Wire names are the app's `AddonType` serial names.
  */
-export const ADDON_TYPES = ['theme', 'layout', 'icon_pack', 'stickers', 'sound_pack', 'snippets', 'plugin'] as const;
+export const ADDON_TYPES = ['theme', 'layout', 'icon_pack', 'stickers', 'sound_pack', 'snippets', 'plugin', 'vocabulary'] as const;
 export type AddonType = (typeof ADDON_TYPES)[number];
 
 export interface TypeInfo {
@@ -106,6 +106,17 @@ export const TYPES: Record<AddonType, TypeInfo> = {
 	// The app downloads at most 1 MB for a plugin (AddonType.Plugin.maxBytes),
 	// though it unpacks up to 4 MB from that.
 	plugin: { dir: 'plugins', file: 'plugin.wmplugin', maxBytes: 1 * MB, binary: true, format: 'wmkeyboard-plugin', noun: 'plugin', title: 'Plugins', template: 'submit-plugin.yml' },
+	// AddonType.Vocabulary.maxBytes and VocabPackFile.MAX_BYTES: 8 MB either way.
+	vocabulary: { dir: 'vocabulary', file: 'pack.wmvocab.json', maxBytes: 8 * MB, binary: false, format: 'wmkeyboard-vocab', noun: 'vocabulary pack', title: 'Vocabulary packs', template: 'submit-vocabulary.yml' },
+};
+
+/**
+ * The form fields only some kinds have, on top of [FIELD_IDS]' shared ones.
+ * A vocabulary pack is in one language, which its manifest entry has to name
+ * (`langId`), so its form asks for it.
+ */
+export const TYPE_FIELD_IDS: Partial<Record<AddonType, readonly string[]>> = {
+	vocabulary: ['language'],
 };
 
 /**

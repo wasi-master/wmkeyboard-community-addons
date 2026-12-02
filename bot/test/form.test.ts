@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { describe, it } from 'node:test';
 import { parse as parseYaml } from 'yaml';
 import { ADDON_TYPES, licensesFor, SUBMIT_MARKER, TYPES } from '../src/constants.ts';
-import { adoptedType, FIELD_IDS, isTicked, parseIssueForm, splitTags, TEMPLATE_FILES, templateFields } from '../src/form.ts';
+import { adoptedType, fieldIdsFor, isTicked, parseIssueForm, SHARED_FIELD_IDS, splitTags, TEMPLATE_FILES, templateFields } from '../src/form.ts';
 import { fixture, LABELS, TEMPLATES } from './helpers.ts';
 
 describe('issue form templates', () => {
@@ -12,9 +12,10 @@ describe('issue form templates', () => {
 		const text = readFileSync(join(TEMPLATES, file), 'utf8');
 		const fields = templateFields(text);
 		const byId = Object.fromEntries(fields.map((f) => [f.id, f]));
+		const type = ADDON_TYPES.find((t) => TYPES[t].template === file)!;
 
 		it(`${file} has exactly the field ids the app pre-fills`, () => {
-			assert.deepEqual(fields.map((f) => f.id).sort(), [...FIELD_IDS].sort());
+			assert.deepEqual(fields.map((f) => f.id).sort(), fieldIdsFor(type).sort());
 		});
 
 		it(`${file} uses the agreed field types`, () => {
@@ -22,9 +23,9 @@ describe('issue form templates', () => {
 			assert.equal(byId.license!.type, 'dropdown');
 			assert.equal(byId.rights!.type, 'checkboxes');
 			for (const id of ['name', 'tags', 'updates', 'based_on']) assert.equal(byId[id]!.type, 'input', id);
+			if (byId.language) assert.equal(byId.language.type, 'input');
 		});
 
-		const type = ADDON_TYPES.find((t) => TYPES[t].template === file)!;
 		it(`${file} offers its kind's licences and adds the submission and type labels`, () => {
 			const doc = parseYaml(text) as { labels: string[]; body: { id?: string; attributes: { options?: unknown[] } }[] };
 			const license = doc.body.find((b) => b.id === 'license')!;
@@ -33,6 +34,13 @@ describe('issue form templates', () => {
 			assert.ok(doc.labels.includes(`type:${type}`));
 		});
 	}
+
+	it('asks only a vocabulary pack for its language', () => {
+		assert.deepEqual(fieldIdsFor('vocabulary').sort(), [...SHARED_FIELD_IDS, 'language'].sort());
+		for (const type of ADDON_TYPES.filter((t) => t !== 'vocabulary')) assert.ok(!fieldIdsFor(type).includes('language'), type);
+		assert.equal(LABELS.get('Language'), 'language');
+		assert.equal(LABELS.get('Vocabulary pack'), 'payload');
+	});
 
 	it('blank issues are off', () => {
 		const config = parseYaml(readFileSync(join(TEMPLATES, 'config.yml'), 'utf8')) as { blank_issues_enabled: boolean };

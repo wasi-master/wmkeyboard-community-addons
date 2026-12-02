@@ -154,6 +154,13 @@ describe('packs', () => {
 	it('takes a snippet file as JSON', () => {
 		assert.equal(classify('{"format":"wmkeyboard-snippets","version":2,"snippets":[]}').type, 'snippets');
 	});
+	it('takes a vocabulary pack as JSON, pasted or wrapped in a zip', () => {
+		const pack = '{"format":"wmkeyboard-vocab","version":1,"pack":{"name":"Verbs"},"words":[{"word":"hablar"}]}';
+		assert.equal(classify(pack).type, 'vocabulary');
+		const out = extractFromZip(zipSync({ 'Verbs.wmvocab.json': strToU8(pack) }));
+		assert.equal(out.name, 'Verbs.wmvocab.json');
+		assert.equal(classifyBytes(out.bytes).type, 'vocabulary');
+	});
 	it('reads a pack renamed to .zip as the pack itself, even with many files', () => {
 		const files: Record<string, string> = {};
 		for (let i = 0; i < 40; i++) files[`icons/x${i}.svg`] = '<svg/>';

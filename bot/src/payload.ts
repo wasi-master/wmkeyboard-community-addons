@@ -3,8 +3,8 @@
  *
  * Three shapes reach it: the app's encoded string (`wmkb:1:` + base64url, no
  * padding, of zlib-wrapped DEFLATE of the file's bytes), a link to a `.zip` the
- * submitter dragged in, or JSON pasted as it is. A theme's, layout's or
- * snippet pack's file is its UTF-8 JSON; an icon, sticker or sound pack's file
+ * submitter dragged in, or JSON pasted as it is. A theme's, layout's,
+ * snippet pack's or vocabulary pack's file is its UTF-8 JSON; an icon, sticker or sound pack's file
  * is a zip of its own, and so is a plugin's `.wmplugin`. Encoders may produce different bytes for the same file,
  * so everything downstream compares decoded content, never encoded strings.
  */
@@ -112,6 +112,7 @@ const ADDON_FILES: { pattern: RegExp; type: AddonType }[] = [
 	{ pattern: /(^|\/)[^/]*\.wmstickers$/i, type: 'stickers' },
 	{ pattern: /(^|\/)[^/]*\.wmsoundpack$/i, type: 'sound_pack' },
 	{ pattern: /(^|\/)[^/]*\.wmplugin$/i, type: 'plugin' },
+	{ pattern: /(^|\/)[^/]*\.wmvocab\.json$/i, type: 'vocabulary' },
 ];
 
 /** The kinds whose zip is known by its `pack.json`. A plugin's is known by its `plugin.json`. */
@@ -162,7 +163,7 @@ export function extractFromZip(bytes: Uint8Array): { name: string; bytes: Uint8A
 	if (entries > LIMITS.zipEntries) throw new PayloadError(`The zip has more than ${LIMITS.zipEntries} files; it should hold one.`);
 	if (!candidates.length) {
 		throw new PayloadError(
-			'The zip holds no theme.wmtheme.json, layout.wmlayout.json, .wmsnippets.json or .wmplugin, and is not an icon, sticker or sound pack or a plugin (no pack.json or plugin.json at its top level).',
+			'The zip holds no theme.wmtheme.json, layout.wmlayout.json, .wmsnippets.json, .wmvocab.json or .wmplugin, and is not an icon, sticker or sound pack or a plugin (no pack.json or plugin.json at its top level).',
 		);
 	}
 	if (candidates.length > 1) throw new PayloadError(`The zip holds ${candidates.length} addon files; send one per issue.`);
@@ -177,6 +178,7 @@ export type Classified =
 	| { type: 'theme'; json: Record<string, unknown> }
 	| { type: 'layout'; shape: 'envelope' | 'layer' | 'bare'; json: Record<string, unknown> }
 	| { type: 'snippets'; json: Record<string, unknown> }
+	| { type: 'vocabulary'; json: Record<string, unknown> }
 	| { type: 'icon_pack' | 'stickers' | 'sound_pack'; manifest: Record<string, unknown>; bytes: Uint8Array }
 	| { type: 'plugin'; manifest: Record<string, unknown>; bytes: Uint8Array; plugin: PluginArchive };
 
@@ -185,7 +187,7 @@ export function classifyBytes(bytes: Uint8Array): Classified {
 	return isZip(bytes) ? classifyPack(bytes) : classify(utf8(bytes));
 }
 
-/** A JSON document: a theme, a layout (three shapes) or a snippet pack. */
+/** A JSON document: a theme, a layout (three shapes), a snippet pack or a vocabulary pack. */
 export function classify(text: string): Classified {
 	let raw: unknown;
 	try {
@@ -200,13 +202,14 @@ export function classify(text: string): Classified {
 	if (format === 'wmkeyboard-layer') return { type: 'layout', shape: 'layer', json: o };
 	if (format === 'wmkeyboard-layouts') throw new PayloadError('This file holds several layouts. Export the one you want to share on its own.');
 	if (format === TYPES.snippets.format) return { type: 'snippets', json: o };
+	if (format === TYPES.vocabulary.format) return { type: 'vocabulary', json: o };
 	if (format === TYPES.plugin.format) throw new PayloadError('This is only the plugin.json of a plugin. Send the whole .wmplugin instead: the `wmkb:1:` text wmpy or the app made, or the file renamed .zip.');
 	const pack = PACK_TYPES.find((t) => TYPES[t].format === format);
 	if (pack) throw new PayloadError(`This is only the pack.json of a ${TYPES[pack].noun}. Attach the whole pack file instead, as a .zip.`);
 	if (typeof format === 'string') throw new PayloadError(`"format": "${format.slice(0, 40)}" is not an addon this repository takes.`);
 	if (o.layers && typeof o.layers === 'object' && typeof o.id === 'string') return { type: 'layout', shape: 'bare', json: o };
 	if (typeof o.id === 'string' && typeof o.name === 'string') return { type: 'theme', json: o };
-	throw new PayloadError('The payload is neither a WM Keyboard theme, a layout nor a snippet pack.');
+	throw new PayloadError('The payload is neither a WM Keyboard theme, a layout, a snippet pack nor a vocabulary pack.');
 }
 
 /**

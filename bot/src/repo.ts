@@ -25,6 +25,8 @@ export interface Meta {
 	updatedAt: string;
 	/** Preview files in the addon's folder, the main one first. */
 	previews: string[];
+	/** A vocabulary pack's language, its manifest entry's `langId`. Absent for every other kind. */
+	langId?: string;
 }
 
 export interface Published {

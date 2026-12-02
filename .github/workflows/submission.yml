@@ -1,5 +1,5 @@
 # Checks an addon submitted through an issue form (a theme, layout, icon pack,
-# sticker pack, sound pack, snippet pack or plugin), previews it, and stages it
+# sticker pack, sound pack, snippet pack, plugin or vocabulary pack), previews it, and stages it
 # on the `pending` branch for a maintainer's /approve.
 #
 #   parse  (read)          read the form, decode the payload, check the rules

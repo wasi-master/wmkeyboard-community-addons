@@ -97,8 +97,14 @@ export async function evaluate(
 	return evaluateSubmission(input);
 }
 
-/** An issue body in the shape GitHub renders a submitted form. */
-export function body(fields: Partial<Record<'name' | 'description' | 'tags' | 'license' | 'updates' | 'based_on' | 'payload' | 'rights', string>>, payloadLabel = 'Theme'): string {
+/**
+ * An issue body in the shape GitHub renders a submitted form. `language` is
+ * only on the vocabulary form, so its heading appears only when it is given.
+ */
+export function body(
+	fields: Partial<Record<'name' | 'description' | 'tags' | 'license' | 'updates' | 'based_on' | 'payload' | 'rights' | 'language', string>>,
+	payloadLabel = 'Theme',
+): string {
 	const v = (s: string | undefined, fallback = '_No response_') => (s === undefined ? fallback : s || '_No response_');
 	return [
 		['Name', v(fields.name, 'Test')],
@@ -107,6 +113,7 @@ export function body(fields: Partial<Record<'name' | 'description' | 'tags' | 'l
 		['License', v(fields.license, 'CC0-1.0')],
 		['Updates', v(fields.updates)],
 		['Based on', v(fields.based_on)],
+		...(fields.language === undefined ? [] : [['Language', v(fields.language)]]),
 		[payloadLabel, v(fields.payload)],
 		['Rights', v(fields.rights, '- [X] I made this, or I have the right to share every image and name in it.')],
 	]

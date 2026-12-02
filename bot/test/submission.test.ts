@@ -229,3 +229,51 @@ describe('packs and snippets', () => {
 		assert.equal(json(r.payload).snippets[0].text, 'Hello there');
 	});
 });
+
+describe('a vocabulary pack', () => {
+	const words = [
+		{ word: 'hablar', pos: ['verb'], senses: [{ pos: 'verb', definition: 'to speak' }] },
+		{ word: 'comer', pos: ['verb'], senses: [{ pos: 'verb', definition: 'to eat' }] },
+	];
+	const pack = (over: Record<string, unknown> = {}) => JSON.stringify({ format: 'wmkeyboard-vocab', version: 1, pack: { id: 'user_1', name: 'Verbs', langId: 'es' }, words, ...over }, null, 2);
+	const send = (payload: string, language: string | undefined = 'es') =>
+		evaluate(body({ name: 'Spanish verbs', payload: encodePayload(payload), language }, 'Vocabulary pack'), { type: 'vocabulary' });
+
+	it('passes with its language, counts its cards and keeps the file as sent', async () => {
+		const r = await send(pack());
+		assert.deepEqual(failing(r), []);
+		assert.equal(r.ok, true);
+		assert.equal(r.type, 'vocabulary');
+		assert.equal(r.id, 'spanish-verbs');
+		assert.equal(r.langId, 'es');
+		assert.equal(r.checks.find((c) => c.title === 'Vocabulary pack')!.detail, '2 cards.');
+		assert.equal(Buffer.from(r.payload!).toString('utf8'), pack());
+	});
+
+	it('needs a language the app has', async () => {
+		assert.deepEqual(failing(await send(pack(), '')), ['Language']);
+		assert.deepEqual(failing(await send(pack(), 'klingon')), ['Language']);
+		assert.equal((await send(pack(), 'ES')).langId, 'es');
+	});
+
+	it('says so when the file names another language, and publishes the form\'s', async () => {
+		const r = await send(pack({ pack: { name: 'Verbs', langId: 'en' } }));
+		assert.equal(r.ok, true);
+		assert.equal(r.langId, 'es');
+		assert.match(r.warnings.join(' '), /file says its words are in `en`/);
+	});
+
+	it('refuses a pack the app could not read, an empty one and one past 5,000 words', async () => {
+		assert.deepEqual(failing(await send(pack({ words: [{ word: 'hablar', pos: 'verb' }] }))), ['Vocabulary pack']);
+		assert.deepEqual(failing(await send(pack({ words: [] }))), ['Vocabulary pack']);
+		const many = Array.from({ length: 5001 }, (_, i) => ({ word: `w${i}`, senses: [{ definition: 'd' }] }));
+		const r = await send(pack({ words: many }));
+		assert.deepEqual(failing(r), ['Vocabulary pack']);
+		assert.match(r.checks.find((c) => c.title === 'Vocabulary pack')!.detail!, /5001 words/);
+	});
+
+	it('is refused on another kind\'s form', async () => {
+		const r = await evaluate(body({ name: 'Verbs', payload: encodePayload(pack()) }, 'Snippets'), { type: 'snippets' });
+		assert.deepEqual(failing(r), ['Form type']);
+	});
+});

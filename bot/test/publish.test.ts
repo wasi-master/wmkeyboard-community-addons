@@ -93,6 +93,15 @@ describe('pending and approve', () => {
 		assert.deepEqual(pm.addons[0]!.previews, ['preview.png']);
 	});
 
+	it('gives a vocabulary pack its language in meta.json and both manifests', () => {
+		const m = metaFor(summary({ type: 'vocabulary', id: 'verbs', langId: 'es' }), [], '2026-12-02T00:00:00Z');
+		assert.equal(m.langId, 'es');
+		const pm = pendingManifest(m, Buffer.from('{"format":"wmkeyboard-vocab","words":[{"word":"a"}]}'), 7);
+		assert.equal(pm.addons[0]!.langId, 'es');
+		assert.equal(pm.addons[0]!.path, 'pack.wmvocab.json');
+		assert.equal(metaFor(summary(), [], 'now').langId, undefined);
+	});
+
 	it('starts new addons at 1.0.0 and bumps updates a minor version', () => {
 		const first = metaFor(summary(), [], '2026-10-01T00:00:00Z');
 		assert.equal(first.version, '1.0.0');

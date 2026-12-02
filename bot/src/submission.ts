@@ -13,6 +13,7 @@ import { checkSize, classifyBytes, decodeEncoded, downloadZip, extractFromZip, f
 import { compareVersions, PLUGIN_ID, PLUGIN_VERSION, pluginFacts, readPluginArchive } from './plugin.ts';
 import type { Published } from './repo.ts';
 import { blockedWord, cleanLine, cleanText, md, slugify } from './text.ts';
+import { checkVocabulary, knownLanguages, LANGUAGE_PATTERN } from './vocabulary.ts';
 
 /** One line of the checklist in the sticky comment. */
 export interface Check {
@@ -58,8 +59,14 @@ export interface SubmissionResult {
 	 */
 	version?: string;
 	/**
+	 * The language a vocabulary pack's words are in, from the form: its
+	 * manifest entry's `langId`, which the app installs it under. Absent for
+	 * every other kind.
+	 */
+	langId?: string;
+	/**
 	 * The payload as it will be published: pretty JSON for a theme, layout or
-	 * snippet pack (layouts normalised), the pack's own bytes for the rest.
+	 * snippet pack (layouts normalised), the file's own bytes for the rest.
 	 */
 	payload: Uint8Array | null;
 }
@@ -144,6 +151,7 @@ export async function evaluateSubmission(input: SubmissionInput): Promise<Submis
 	let type: AddonType | null = null;
 	let payload: Uint8Array | null = null;
 	let classified: Classified | null = null;
+	let received: Uint8Array | null = null;
 	try {
 		const source = findPayload(fields.payload);
 		let bytes: Uint8Array;
@@ -164,6 +172,7 @@ export async function evaluateSubmission(input: SubmissionInput): Promise<Submis
 		classified = classifyBytes(bytes);
 		type = classified.type;
 		checkSize(type, bytes.byteLength);
+		received = bytes;
 		pass('Payload', source.kind === 'zip' ? 'Read from the attached zip.' : undefined);
 	} catch (e) {
 		if (!(e instanceof PayloadError)) throw e;
@@ -172,6 +181,22 @@ export async function evaluateSubmission(input: SubmissionInput): Promise<Submis
 
 	if (type && formType && type !== formType) {
 		fail('Form type', `This is a ${TYPES[type].noun}, sent with the ${TYPES[formType].noun} form. Open a new issue with "Submit a ${TYPES[type].noun}".`);
+	}
+
+	// A vocabulary pack's language: the app installs it into that language's
+	// packs, and refuses a language it doesn't register. Asked on the
+	// vocabulary form only; a pack sent with another form already fails above.
+	let langId: string | undefined;
+	if (formType === 'vocabulary' || (!formType && type === 'vocabulary')) {
+		const language = cleanLine(fields.language).toLowerCase();
+		if (!language) {
+			fail('Language', 'Give the language the words are in, as WM Keyboard\'s id for it: `es` for Spanish, `de` for German, `bn` for Bangla.');
+		} else if (!LANGUAGE_PATTERN.test(language) || !knownLanguages().has(language)) {
+			fail('Language', `${md(language.slice(0, 32))} is not a language id WM Keyboard has. Use the short id, such as \`es\` for Spanish; the full list is \`bot/lang-ids.txt\`.`);
+		} else {
+			langId = language;
+			pass('Language', `\`${language}\``);
+		}
 	}
 
 	// Id: free, or an update the submitter owns.
@@ -250,6 +275,20 @@ export async function evaluateSubmission(input: SubmissionInput): Promise<Submis
 			case 'snippets':
 				payload = text(classified.json);
 				break;
+			case 'vocabulary': {
+				const checked = checkVocabulary(classified.json);
+				if (checked.problems.length) fail('Vocabulary pack', checked.problems.join(' '));
+				else pass('Vocabulary pack', `${checked.cards} card${checked.cards === 1 ? '' : 's'}.`);
+				warnings.push(...checked.warnings);
+				if (langId && checked.stated && checked.stated !== langId) {
+					warnings.push(
+						`The file says its words are in \`${md(checked.stated.slice(0, 32))}\`, and the form says \`${langId}\`. It is published as \`${langId}\`, which is the language the app installs it in.`,
+					);
+				}
+				// Byte for byte, as exported: re-printing a pack near the cap could push it over.
+				payload = received;
+				break;
+			}
 			case 'plugin': {
 				const checked = checkPlugin(classified.manifest, { id, name, isUpdate, published: input.published, root: input.root, submitter: issue.user });
 				checks.push(...checked.checks);
@@ -282,6 +321,7 @@ export async function evaluateSubmission(input: SubmissionInput): Promise<Submis
 		submitter: issue.user,
 		issue: issue.number,
 		...(version ? { version } : {}),
+		...(langId ? { langId } : {}),
 		payload,
 	};
 }

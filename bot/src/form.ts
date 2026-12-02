@@ -10,11 +10,19 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse as parseYaml } from 'yaml';
-import { ADDON_TYPES, SUBMIT_MARKER, TYPES, type AddonType } from './constants.ts';
+import { ADDON_TYPES, SUBMIT_MARKER, TYPE_FIELD_IDS, TYPES, type AddonType } from './constants.ts';
 
 /** The ids the app pre-fills. A contract: the app writes them into URLs. */
-export const FIELD_IDS = ['name', 'description', 'tags', 'license', 'updates', 'based_on', 'payload', 'rights'] as const;
+export const FIELD_IDS = ['name', 'description', 'tags', 'license', 'updates', 'based_on', 'payload', 'rights', 'language'] as const;
 export type FieldId = (typeof FIELD_IDS)[number];
+
+/** The ids every form has. A kind's own ([TYPE_FIELD_IDS]) come on top. */
+export const SHARED_FIELD_IDS: readonly FieldId[] = FIELD_IDS.filter((id) => !Object.values(TYPE_FIELD_IDS).some((own) => own?.includes(id)));
+
+/** The field ids [type]'s form has. */
+export function fieldIdsFor(type: AddonType): FieldId[] {
+	return [...SHARED_FIELD_IDS, ...((TYPE_FIELD_IDS[type] ?? []) as readonly FieldId[])];
+}
 
 export const TEMPLATE_FILES = Object.values(TYPES).map((t) => t.template);
 
