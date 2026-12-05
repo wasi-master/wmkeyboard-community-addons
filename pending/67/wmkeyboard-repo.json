@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #67",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/67"
+  },
+  "addons": [
+    {
+      "id": "eva-01-nerv",
+      "type": "theme",
+      "name": "EVA-01 NERV",
+      "version": "1.0.0",
+      "author": "ogdrl",
+      "description": "Neon Genesis Evangelion Unit-01 colorway — black keycaps with NERV-green legends in a purple case, plus a green press-glow. For the full backlit effect, set Key lighting to green, Wave, behind the keys.",
+      "tags": [
+        "dark",
+        "anime",
+        "evangelion",
+        "eva",
+        "purple",
+        "green",
+        "neon",
+        "nerv"
+      ],
+      "path": "theme.wmtheme.json",
+      "sha256": "8008a314a8eb05761f77f3656957db71ae0f49a89687ac6620efe1a37f2463ea",
+      "sizeBytes": 4992,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}
