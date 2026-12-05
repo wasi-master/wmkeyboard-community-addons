@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #66",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/66"
+  },
+  "addons": [
+    {
+      "id": "danmoeum",
+      "type": "layout",
+      "name": "단모음 (Danmoeum) 에디션",
+      "version": "1.0.0",
+      "author": "hun-min",
+      "description": "ㅗ->ㅛ, ㅜ->ㅠ 안되는 버그 수정 및 기본 특수기호 추가",
+      "tags": [],
+      "path": "layout.wmlayout.json",
+      "sha256": "1f5d2461102421edbec1a2d614a2db9b6824fd67c7f17422e78627cbd6d9deea",
+      "sizeBytes": 5906,
+      "previews": [
+        "preview.png",
+        "preview-dark.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}

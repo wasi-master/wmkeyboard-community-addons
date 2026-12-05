@@ -1,0 +1,269 @@
+{
+  "format": "wmkeyboard-layout",
+  "version": 1,
+  "layout": {
+    "id": "custom_1796426327173",
+    "name": "단모음 (Danmoeum) 에디션",
+    "langId": "ko",
+    "layers": {
+      "letters": {
+        "rows": [
+          [
+            {
+              "label": "ㅂ",
+              "shiftLabel": "ㅃ",
+              "longPress": [
+                "ㅃ"
+              ],
+              "multitap": [
+                "ㅃ"
+              ]
+            },
+            {
+              "label": "ㅈ",
+              "shiftLabel": "ㅉ",
+              "longPress": [
+                "ㅉ"
+              ],
+              "multitap": [
+                "ㅉ"
+              ]
+            },
+            {
+              "label": "ㄷ",
+              "shiftLabel": "ㄸ",
+              "longPress": [
+                "ㄸ"
+              ],
+              "multitap": [
+                "ㄸ"
+              ]
+            },
+            {
+              "label": "ㄱ",
+              "shiftLabel": "ㄲ",
+              "longPress": [
+                "ㄲ"
+              ],
+              "multitap": [
+                "ㄲ"
+              ]
+            },
+            {
+              "label": "ㅅ",
+              "shiftLabel": "ㅆ",
+              "longPress": [
+                "ㅆ"
+              ],
+              "multitap": [
+                "ㅆ"
+              ]
+            },
+            {
+              "label": "ㅗ",
+              "shiftLabel": "<",
+              "longPress": [
+                "<"
+              ],
+              "multitap": [
+                "ㅛ"
+              ]
+            },
+            {
+              "label": "ㅐ",
+              "shiftLabel": ">",
+              "longPress": [
+                ">"
+              ],
+              "multitap": [
+                "ㅒ"
+              ]
+            },
+            {
+              "label": "ㅔ",
+              "shiftLabel": "=",
+              "longPress": [
+                "="
+              ]
+            }
+          ],
+          [
+            {
+              "label": "ㅁ",
+              "shiftLabel": "~",
+              "longPress": [
+                "~"
+              ]
+            },
+            {
+              "label": "ㄴ",
+              "shiftLabel": "#",
+              "longPress": [
+                "#"
+              ]
+            },
+            {
+              "label": "ㅇ",
+              "shiftLabel": "=",
+              "longPress": [
+                "="
+              ]
+            },
+            {
+              "label": "ㄹ",
+              "shiftLabel": "%",
+              "longPress": [
+                "%"
+              ]
+            },
+            {
+              "label": "ㅎ",
+              "shiftLabel": "&",
+              "longPress": [
+                "&"
+              ]
+            },
+            {
+              "label": "ㅓ",
+              "shiftLabel": "(",
+              "longPress": [
+                "("
+              ],
+              "multitap": [
+                "ㅕ"
+              ]
+            },
+            {
+              "label": "ㅏ",
+              "shiftLabel": ")",
+              "longPress": [
+                ")"
+              ],
+              "multitap": [
+                "ㅑ"
+              ]
+            },
+            {
+              "label": "ㅣ",
+              "shiftLabel": "/",
+              "longPress": [
+                "/"
+              ]
+            }
+          ],
+          [
+            {
+              "label": "⇧",
+              "action": {
+                "type": "shift"
+              },
+              "width": 1.5
+            },
+            {
+              "label": "ㅋ",
+              "shiftLabel": "*",
+              "repeatOnHold": true
+            },
+            {
+              "label": "ㅌ",
+              "shiftLabel": "\"",
+              "longPress": [
+                "\""
+              ]
+            },
+            {
+              "label": "ㅊ",
+              "shiftLabel": "'",
+              "longPress": [
+                "'"
+              ]
+            },
+            {
+              "label": "ㅍ",
+              "shiftLabel": ":",
+              "longPress": [
+                ":"
+              ]
+            },
+            {
+              "label": "ㅜ",
+              "shiftLabel": "!",
+              "longPress": [
+                "!"
+              ],
+              "multitap": [
+                "ㅠ"
+              ]
+            },
+            {
+              "label": "ㅡ",
+              "shiftLabel": "?",
+              "longPress": [
+                "?"
+              ]
+            },
+            {
+              "label": "⌫",
+              "action": {
+                "type": "delete"
+              },
+              "width": 1.5
+            }
+          ],
+          [
+            {
+              "label": "?123",
+              "action": {
+                "type": "symbols"
+              },
+              "width": 1.5
+            },
+            {
+              "label": ",",
+              "longPress": [
+                "!",
+                "?"
+              ],
+              "role": "Comma"
+            },
+            {
+              "label": "🌐",
+              "action": {
+                "type": "language_switch"
+              }
+            },
+            {
+              "label": " ",
+              "action": {
+                "type": "space"
+              },
+              "width": 4
+            },
+            {
+              "label": ".",
+              "longPress": [
+                "…",
+                "·",
+                "※",
+                ",",
+                "?",
+                "!",
+                ":",
+                ";"
+              ],
+              "role": "Period"
+            },
+            {
+              "label": "⏎",
+              "action": {
+                "type": "enter"
+              },
+              "width": 1.5
+            }
+          ]
+        ]
+      }
+    },
+    "version": 3
+  }
+}
