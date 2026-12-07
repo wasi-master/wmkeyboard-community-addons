@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #71",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/71"
+  },
+  "addons": [
+    {
+      "id": "spirited-away-inspired-theme",
+      "type": "theme",
+      "name": "Spirited Away inspired theme",
+      "version": "1.0.0",
+      "author": "AstronomicLee",
+      "description": "Explore a theme that brings back the nostalgia of Spirited Away the movie.",
+      "tags": [
+        "gloss",
+        "glass"
+      ],
+      "path": "theme.wmtheme.json",
+      "sha256": "dc997b2c0bf577b1b51db0484b1ca9a5e761ec454ba716eaf2c5c61a5f503e0e",
+      "sizeBytes": 5558,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

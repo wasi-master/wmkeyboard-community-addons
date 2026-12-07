@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC-BY-4.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`spirited-away-inspired-theme`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "spirited-away-inspired-theme",
+  "isUpdate": false,
+  "name": "Spirited Away inspired theme",
+  "description": "Explore a theme that brings back the nostalgia of Spirited Away the movie.",
+  "tags": [
+    "gloss",
+    "glass"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "AstronomicLee",
+    "id": 103612029
+  },
+  "issue": 71
+}

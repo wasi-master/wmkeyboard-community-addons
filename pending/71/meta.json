@@ -1,0 +1,25 @@
+{
+  "id": "spirited-away-inspired-theme",
+  "type": "theme",
+  "name": "Spirited Away inspired theme",
+  "description": "Explore a theme that brings back the nostalgia of Spirited Away the movie.",
+  "tags": [
+    "gloss",
+    "glass"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "AstronomicLee",
+    "id": 103612029
+  },
+  "issues": [
+    71
+  ],
+  "createdAt": "2026-12-07T23:22:52.591Z",
+  "updatedAt": "2026-12-07T23:22:52.591Z",
+  "previews": [
+    "preview.png"
+  ]
+}
