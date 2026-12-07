@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC-BY-4.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`motherboard-keyboard`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "motherboard-keyboard",
+  "isUpdate": false,
+  "name": "MotherBoard Keyboard",
+  "description": "Welcome to the motherboard skin keyboard. It contains background effects and key effects to make it feel like youre in the matrix!",
+  "tags": [
+    "tech",
+    "green",
+    "effects"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "AstronomicLee",
+    "id": 103612029
+  },
+  "issue": 70
+}

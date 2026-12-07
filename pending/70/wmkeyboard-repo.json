@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #70",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/70"
+  },
+  "addons": [
+    {
+      "id": "motherboard-keyboard",
+      "type": "theme",
+      "name": "MotherBoard Keyboard",
+      "version": "1.0.0",
+      "author": "AstronomicLee",
+      "description": "Welcome to the motherboard skin keyboard. It contains background effects and key effects to make it feel like youre in the matrix!",
+      "tags": [
+        "tech",
+        "green",
+        "effects"
+      ],
+      "path": "theme.wmtheme.json",
+      "sha256": "4f5a04eef9f0055f71affa52aabffc839d6e09c06b9c333a06709e8f282f7fdd",
+      "sizeBytes": 5555,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
