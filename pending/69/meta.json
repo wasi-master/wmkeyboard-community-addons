@@ -1,0 +1,22 @@
+{
+  "id": "calico-cattuchino",
+  "type": "theme",
+  "name": "Calico Cattuchino",
+  "description": "Inspired by Calicoz",
+  "tags": [],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "AstronomicLee",
+    "id": 103612029
+  },
+  "issues": [
+    69
+  ],
+  "createdAt": "2026-12-07T03:04:07.504Z",
+  "updatedAt": "2026-12-07T03:04:07.504Z",
+  "previews": [
+    "preview.png"
+  ]
+}

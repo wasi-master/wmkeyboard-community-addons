@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #69",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/69"
+  },
+  "addons": [
+    {
+      "id": "calico-cattuchino",
+      "type": "theme",
+      "name": "Calico Cattuchino",
+      "version": "1.0.0",
+      "author": "AstronomicLee",
+      "description": "Inspired by Calicoz",
+      "tags": [],
+      "path": "theme.wmtheme.json",
+      "sha256": "f339b33b398323346f6b975d585ae8b4d01162995d3c3a1a6deb99e66c723e40",
+      "sizeBytes": 5365,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}
