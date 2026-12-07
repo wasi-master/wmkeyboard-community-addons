@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC-BY-4.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`honeycomb`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "honeycomb",
+  "isUpdate": false,
+  "name": "HoneyComb",
+  "description": "Just a honeycomb delight keyboard",
+  "tags": [
+    "light",
+    "gradiant",
+    "nature",
+    "minimal"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "AstronomicLee",
+    "id": 103612029
+  },
+  "issue": 68
+}

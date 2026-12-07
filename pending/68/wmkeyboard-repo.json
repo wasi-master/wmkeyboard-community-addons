@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #68",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/68"
+  },
+  "addons": [
+    {
+      "id": "honeycomb",
+      "type": "theme",
+      "name": "HoneyComb",
+      "version": "1.0.0",
+      "author": "AstronomicLee",
+      "description": "Just a honeycomb delight keyboard",
+      "tags": [
+        "light",
+        "gradiant",
+        "nature",
+        "minimal"
+      ],
+      "path": "theme.wmtheme.json",
+      "sha256": "37a330d0aa7d37e44570f5db9bb1378354d1cbeb7537d79043b0b45c8825cd38",
+      "sizeBytes": 5712,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

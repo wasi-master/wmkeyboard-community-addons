@@ -1,0 +1,27 @@
+{
+  "id": "honeycomb",
+  "type": "theme",
+  "name": "HoneyComb",
+  "description": "Just a honeycomb delight keyboard",
+  "tags": [
+    "light",
+    "gradiant",
+    "nature",
+    "minimal"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "AstronomicLee",
+    "id": 103612029
+  },
+  "issues": [
+    68
+  ],
+  "createdAt": "2026-12-07T02:43:38.091Z",
+  "updatedAt": "2026-12-07T02:43:38.091Z",
+  "previews": [
+    "preview.png"
+  ]
+}
