@@ -1,0 +1,22 @@
+{
+  "id": "terminal-keyboard",
+  "type": "theme",
+  "name": "terminal keyboard",
+  "description": "teclado com estilo de terminal minimalista(pelo meno e o que eu acho).",
+  "tags": [],
+  "license": "CC-BY-4.0",
+  "basedOn": "com.wasimaster.wmkeyboard.community/mono-frosted-glass",
+  "version": "1.0.0",
+  "submitter": {
+    "login": "Miguel-adb",
+    "id": 360238734
+  },
+  "issues": [
+    77
+  ],
+  "createdAt": "2026-12-08T13:21:34.492Z",
+  "updatedAt": "2026-12-08T13:21:34.492Z",
+  "previews": [
+    "preview.png"
+  ]
+}

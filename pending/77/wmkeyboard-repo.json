@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #77",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/77"
+  },
+  "addons": [
+    {
+      "id": "terminal-keyboard",
+      "type": "theme",
+      "name": "terminal keyboard",
+      "version": "1.0.0",
+      "author": "Miguel-adb",
+      "description": "teclado com estilo de terminal minimalista(pelo meno e o que eu acho).",
+      "tags": [],
+      "path": "theme.wmtheme.json",
+      "sha256": "ca4a2260ff7a522ee674b95f42295992cedd5c59ce6853689b613e0ede67cad7",
+      "sizeBytes": 5916,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC-BY-4.0",
+      "basedOn": "com.wasimaster.wmkeyboard.community/mono-frosted-glass"
+    }
+  ]
+}

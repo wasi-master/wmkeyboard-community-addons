@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC-BY-4.0"
+    },
+    {
+      "title": "Remix credit",
+      "ok": true,
+      "detail": "Based on `com.wasimaster.wmkeyboard.community/mono-frosted-glass`."
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`terminal-keyboard`"
+    }
+  ],
+  "warnings": [
+    "The colours are very close to `mono-frosted-glass`. Fine for a remix (the \"Based on\" line credits it); a maintainer will take a look."
+  ],
+  "type": "theme",
+  "id": "terminal-keyboard",
+  "isUpdate": false,
+  "name": "terminal keyboard",
+  "description": "teclado com estilo de terminal minimalista(pelo meno e o que eu acho).",
+  "tags": [],
+  "license": "CC-BY-4.0",
+  "basedOn": "com.wasimaster.wmkeyboard.community/mono-frosted-glass",
+  "submitter": {
+    "login": "Miguel-adb",
+    "id": 360238734
+  },
+  "issue": 77
+}
