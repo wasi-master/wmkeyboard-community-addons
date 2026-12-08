@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #74",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/74"
+  },
+  "addons": [
+    {
+      "id": "the-herta",
+      "type": "theme",
+      "name": "The Herta",
+      "version": "1.0.0",
+      "author": "quantumphysics789-debug",
+      "description": "The herta from HSR game. I hope u like it 💝",
+      "tags": [
+        "violet",
+        "hsr",
+        "game"
+      ],
+      "path": "theme.wmtheme.json",
+      "sha256": "c267f3b666ed3a215b008f88cfa43cd9e3c8d2cbcdb31cab235a5aada4879de7",
+      "sizeBytes": 920210,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}

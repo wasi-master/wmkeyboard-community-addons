@@ -1,0 +1,26 @@
+{
+  "id": "the-herta",
+  "type": "theme",
+  "name": "The Herta",
+  "description": "The herta from HSR game. I hope u like it 💝",
+  "tags": [
+    "violet",
+    "hsr",
+    "game"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "quantumphysics789-debug",
+    "id": 230010350
+  },
+  "issues": [
+    74
+  ],
+  "createdAt": "2026-12-08T01:16:31.102Z",
+  "updatedAt": "2026-12-08T01:16:31.102Z",
+  "previews": [
+    "preview.png"
+  ]
+}

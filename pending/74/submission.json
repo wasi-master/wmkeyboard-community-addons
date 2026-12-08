@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC0-1.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true,
+      "detail": "Read from the attached zip."
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`the-herta`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "the-herta",
+  "isUpdate": false,
+  "name": "The Herta",
+  "description": "The herta from HSR game. I hope u like it 💝",
+  "tags": [
+    "violet",
+    "hsr",
+    "game"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "quantumphysics789-debug",
+    "id": 230010350
+  },
+  "issue": 74
+}
