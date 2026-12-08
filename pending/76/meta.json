@@ -1,0 +1,24 @@
+{
+  "id": "quick-bill-pro",
+  "type": "plugin",
+  "name": "Quick Bill Pro",
+  "description": "Quick bill generator",
+  "tags": [
+    "biil",
+    "invoice",
+    "receipt"
+  ],
+  "license": "MIT",
+  "basedOn": null,
+  "version": "2.0.0",
+  "submitter": {
+    "login": "mini-page",
+    "id": 146421384
+  },
+  "issues": [
+    76
+  ],
+  "createdAt": "2026-12-08T06:37:27.544Z",
+  "updatedAt": "2026-12-08T06:37:27.544Z",
+  "previews": []
+}

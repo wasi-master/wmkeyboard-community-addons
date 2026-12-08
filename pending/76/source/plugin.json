@@ -1,0 +1,21 @@
+{
+  "format": "wmkeyboard-plugin",
+  "id": "com.rg.quickbill",
+  "name": "Quick Bill Pro",
+  "pluginVersion": "2.0.0",
+  "author": "RG",
+  "description": "Fast itemized billing with saved products, persistent drafts, bill history, discounts, GST, Hindi/English output, and amount in words.",
+  "apiVersion": 5,
+  "entry": "main.py",
+  "permissions": [
+    "storage",
+    "share"
+  ],
+  "tool": {
+    "icon": "receipt_long",
+    "tile": true,
+    "float": true,
+    "keyword": "bill",
+    "chip": true
+  }
+}

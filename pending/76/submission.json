@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "MIT"
+    },
+    {
+      "title": "Payload",
+      "ok": true,
+      "detail": "Read from the attached zip."
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`quick-bill-pro`"
+    },
+    {
+      "title": "Plugin id",
+      "ok": true,
+      "detail": "`com.rg.quickbill`"
+    },
+    {
+      "title": "Plugin version",
+      "ok": true,
+      "detail": "2.0.0"
+    }
+  ],
+  "warnings": [],
+  "type": "plugin",
+  "id": "quick-bill-pro",
+  "isUpdate": false,
+  "name": "Quick Bill Pro",
+  "description": "Quick bill generator",
+  "tags": [
+    "biil",
+    "invoice",
+    "receipt"
+  ],
+  "license": "MIT",
+  "basedOn": null,
+  "submitter": {
+    "login": "mini-page",
+    "id": 146421384
+  },
+  "issue": 76,
+  "version": "2.0.0"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #76",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/76"
+  },
+  "addons": [
+    {
+      "id": "quick-bill-pro",
+      "type": "plugin",
+      "name": "Quick Bill Pro",
+      "version": "2.0.0",
+      "author": "mini-page",
+      "description": "Quick bill generator",
+      "tags": [
+        "biil",
+        "invoice",
+        "receipt"
+      ],
+      "path": "plugin.wmplugin",
+      "sha256": "1f05f79548a061babafba86b903a3647efa6f8ee0a8313976fcd3e89c5c1bf3f",
+      "sizeBytes": 7963,
+      "previews": [],
+      "license": "MIT"
+    }
+  ]
+}
