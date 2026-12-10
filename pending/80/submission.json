@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC-BY-SA-4.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`gaueko-argiak`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "gaueko-argiak",
+  "isUpdate": false,
+  "name": "Gaueko Argiak",
+  "description": "Night lights, dark contraste theme.",
+  "tags": [],
+  "license": "CC-BY-SA-4.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "zgll2022",
+    "id": 109348463
+  },
+  "issue": 80
+}
