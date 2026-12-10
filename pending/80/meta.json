@@ -2,7 +2,7 @@
   "id": "gaueko-argiak",
   "type": "theme",
   "name": "Gaueko Argiak",
-  "description": "Night lights, dark contraste theme.",
+  "description": "Night lights, dark contrast theme.",
   "tags": [],
   "license": "CC-BY-SA-4.0",
   "basedOn": null,
@@ -14,8 +14,8 @@
   "issues": [
     80
   ],
-  "createdAt": "2026-12-10T22:20:29.303Z",
-  "updatedAt": "2026-12-10T22:20:29.303Z",
+  "createdAt": "2026-12-10T22:26:03.227Z",
+  "updatedAt": "2026-12-10T22:26:03.227Z",
   "previews": [
     "preview.png"
   ]
