@@ -1,0 +1,28 @@
+{
+  "id": "super-expressive",
+  "type": "theme",
+  "name": "Super Expressive",
+  "description": "Expressive material you based theme",
+  "tags": [
+    "expressive",
+    "materail",
+    "theme you",
+    "dark",
+    "light"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "mini-page",
+    "id": 146421384
+  },
+  "issues": [
+    79
+  ],
+  "createdAt": "2026-12-10T09:14:13.202Z",
+  "updatedAt": "2026-12-10T09:14:13.202Z",
+  "previews": [
+    "preview.png"
+  ]
+}
