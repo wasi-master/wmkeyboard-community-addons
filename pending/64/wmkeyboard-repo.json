@@ -26,7 +26,8 @@
       "sizeBytes": 7450,
       "previews": [
         "preview.png",
-        "preview-dark.png"
+        "preview-dark.png",
+        "preview-shift.png"
       ],
       "license": "CC0-1.0"
     }
