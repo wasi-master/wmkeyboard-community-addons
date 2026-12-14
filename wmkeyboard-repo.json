@@ -75,6 +75,34 @@
       "license": "CC-BY-4.0"
     },
     {
+      "id": "eva-01-nerv",
+      "type": "theme",
+      "name": "EVA-01 NERV",
+      "version": "1.0.0",
+      "author": "ogdrl",
+      "description": "Neon Genesis Evangelion Unit-01 colorway — black keycaps with NERV-green legends in a purple case, plus a green press-glow. For the full backlit effect, set Key lighting to green, Wave, behind the keys.",
+      "tags": [
+        "dark",
+        "anime",
+        "evangelion",
+        "eva",
+        "purple",
+        "green",
+        "neon",
+        "nerv"
+      ],
+      "path": "addons/themes/eva-01-nerv/theme.wmtheme.json",
+      "sha256": "8008a314a8eb05761f77f3656957db71ae0f49a89687ac6620efe1a37f2463ea",
+      "sizeBytes": 4992,
+      "previews": [
+        "addons/themes/eva-01-nerv/preview.png",
+        "addons/themes/eva-01-nerv/preview-tools.png",
+        "addons/themes/eva-01-nerv/preview-clipboard.png",
+        "addons/themes/eva-01-nerv/preview-editing.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "frostkey",
       "type": "theme",
       "name": "FROSTKEY",
