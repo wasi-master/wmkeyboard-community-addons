@@ -473,6 +473,27 @@
       "license": "CC-BY-4.0"
     },
     {
+      "id": "red-os",
+      "type": "theme",
+      "name": "Red-os",
+      "version": "1.0.0",
+      "author": "mamamiajason515-stack",
+      "description": "nothing inspired",
+      "tags": [
+        "theme"
+      ],
+      "path": "addons/themes/red-os/theme.wmtheme.json",
+      "sha256": "113e5a08ab38ac8a77f619361e6f1af16aa5d2ee7bf548c055aef94eb6ecf7aa",
+      "sizeBytes": 4266,
+      "previews": [
+        "addons/themes/red-os/preview.png",
+        "addons/themes/red-os/preview-tools.png",
+        "addons/themes/red-os/preview-clipboard.png",
+        "addons/themes/red-os/preview-editing.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "retro",
       "type": "theme",
       "name": "Retro",
