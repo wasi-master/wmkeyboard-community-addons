@@ -106,7 +106,11 @@ None yet. Be the first: [submit one](https://github.com/wasi-master/wmkeyboard-c
 
 ## Plugins
 
-None yet. Be the first: [submit one](https://github.com/wasi-master/wmkeyboard-community-addons/issues/new?template=submit-plugin.yml).
+<table>
+<tr>
+<td valign="top" width="33%"><a href="addons/plugins/quick-bill-pro"><sub>Quick bill generator</sub></a><br><b>Quick Bill Pro</b><br><sub>by mini-page · MIT · v2.0.0</sub></td>
+</tr>
+</table>
 
 ## Vocabulary packs
 
@@ -156,7 +160,8 @@ On a phone with WM Keyboard, these links go straight to the addon's page in the 
 | [quickedit\+gboard Symbols](addons/layouts/quickedit-gboard-symbols) | layout | xyz12344 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=quickedit-gboard-symbols) |
 | [Hindi / Marathi \(Devanagari\)](addons/layouts/hindi-marathi-devanagari) | layout | RamPawar7 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=hindi-marathi-devanagari) |
 | [Pureline Icon pack](addons/icon-packs/pureline-icon-pack) | icon pack | Episode12 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=pureline-icon-pack) |
+| [Quick Bill Pro](addons/plugins/quick-bill-pro) | plugin | mini-page | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=quick-bill-pro) |
 
 ---
 
-38 addons, indexed by [`wmkeyboard-repo.json`](wmkeyboard-repo.json) (raw: `https://raw.githubusercontent.com/wasi-master/wmkeyboard-community-addons/main/wmkeyboard-repo.json`). Each addon is published under the licence on its card; the bot and tooling under `bot/` are MIT. Names and descriptions are limited to 60 and 500 characters.
+39 addons, indexed by [`wmkeyboard-repo.json`](wmkeyboard-repo.json) (raw: `https://raw.githubusercontent.com/wasi-master/wmkeyboard-community-addons/main/wmkeyboard-repo.json`). Each addon is published under the licence on its card; the bot and tooling under `bot/` are MIT. Names and descriptions are limited to 60 and 500 characters.

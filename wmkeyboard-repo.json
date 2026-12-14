@@ -840,6 +840,24 @@
         "addons/icon-packs/pureline-icon-pack/preview.png"
       ],
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "quick-bill-pro",
+      "type": "plugin",
+      "name": "Quick Bill Pro",
+      "version": "2.0.0",
+      "author": "mini-page",
+      "description": "Quick bill generator",
+      "tags": [
+        "biil",
+        "invoice",
+        "receipt"
+      ],
+      "path": "addons/plugins/quick-bill-pro/plugin.wmplugin",
+      "sha256": "1f05f79548a061babafba86b903a3647efa6f8ee0a8313976fcd3e89c5c1bf3f",
+      "sizeBytes": 7963,
+      "previews": [],
+      "license": "MIT"
     }
   ]
 }
