@@ -28,7 +28,10 @@
       "sha256": "be9d90bec48a379def6a50425c40cfbd2dd880c16bb597f090ae5c481ba69f41",
       "sizeBytes": 11542,
       "previews": [
-        "preview.png"
+        "preview.png",
+        "preview-tools.png",
+        "preview-clipboard.png",
+        "preview-editing.png"
       ],
       "license": "CC0-1.0"
     }
