@@ -600,6 +600,26 @@
       "license": "CC-BY-4.0"
     },
     {
+      "id": "terminal-keyboard",
+      "type": "theme",
+      "name": "terminal keyboard",
+      "version": "1.0.0",
+      "author": "Miguel-adb",
+      "description": "teclado com estilo de terminal minimalista(pelo meno e o que eu acho).",
+      "tags": [],
+      "path": "addons/themes/terminal-keyboard/theme.wmtheme.json",
+      "sha256": "ca4a2260ff7a522ee674b95f42295992cedd5c59ce6853689b613e0ede67cad7",
+      "sizeBytes": 5916,
+      "previews": [
+        "addons/themes/terminal-keyboard/preview.png",
+        "addons/themes/terminal-keyboard/preview-tools.png",
+        "addons/themes/terminal-keyboard/preview-clipboard.png",
+        "addons/themes/terminal-keyboard/preview-editing.png"
+      ],
+      "license": "CC-BY-4.0",
+      "basedOn": "com.wasimaster.wmkeyboard.community/mono-frosted-glass"
+    },
+    {
       "id": "futo-keyboard-symbol-layout",
       "type": "layout",
       "name": "Futo keyboard symbol layout",
