@@ -14,10 +14,11 @@
   "issues": [
     66
   ],
-  "createdAt": "2026-12-14T17:51:16.022Z",
-  "updatedAt": "2026-12-14T17:51:16.022Z",
+  "createdAt": "2026-12-14T18:06:02.755Z",
+  "updatedAt": "2026-12-14T18:06:02.755Z",
   "previews": [
     "preview.png",
-    "preview-dark.png"
+    "preview-dark.png",
+    "preview-shift.png"
   ]
 }
