@@ -140,6 +140,28 @@ describe('form rules', () => {
 		assert.equal(r.basedOn, 'com.wasimaster.wmkeyboard.community/pastel');
 	});
 
+	it('fills in this repository for an id or a name, however it is typed', async () => {
+		const root = tree([{ meta: meta({ id: 'pastel-2', type: 'theme', name: 'Pastel Punk' }), payload: THEME }]);
+		for (const based_on of ['Pastel-2', '`pastel-2`', 'pastel punk', 'com.wasimaster.wmkeyboard.community/pastel-2', 'wmkeyboard-community-addons/pastel-2']) {
+			const r = await evaluate(body({ name: 'Pastel Dark', based_on, payload: encodePayload(THEME) }), { root });
+			assert.deepEqual(failing(r), [], based_on);
+			assert.equal(r.basedOn, 'com.wasimaster.wmkeyboard.community/pastel-2', based_on);
+		}
+		const other = await evaluate(body({ name: 'Pastel Dark', based_on: 'com.example/pastel-2', payload: encodePayload(THEME) }), { root });
+		assert.equal(other.basedOn, 'com.example/pastel-2');
+		const typo = await evaluate(body({ name: 'Pastel Dark', based_on: 'wmkeyboard-community-addons/pastle', payload: encodePayload(THEME) }), { root });
+		assert.deepEqual(failing(typo), ['Remix credit']);
+	});
+
+	it('does not guess between two addons with the same name', async () => {
+		const root = tree([
+			{ meta: meta({ id: 'pastel', type: 'theme', name: 'Pastel Punk' }), payload: THEME },
+			{ meta: meta({ id: 'pastel-2', type: 'theme', name: 'Pastel Punk' }), payload: THEME },
+		]);
+		const r = await evaluate(body({ name: 'Pastel Dark', based_on: 'Pastel Punk', payload: encodePayload(THEME) }), { root });
+		assert.deepEqual(failing(r), ['Remix credit']);
+	});
+
 	it('refuses the same id in Updates and Based on, saying which to clear', async () => {
 		const root = tree([{ meta: meta({ id: 'pastel', type: 'theme', name: 'Pastel' }), payload: THEME }]);
 		const r = await evaluate(body({ name: 'Pastel Dark', updates: 'pastel', based_on: 'pastel', payload: encodePayload(THEME) }), { root });

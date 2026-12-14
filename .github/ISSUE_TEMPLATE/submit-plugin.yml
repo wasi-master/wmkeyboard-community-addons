@@ -71,7 +71,7 @@ body:
     id: based_on
     attributes:
       label: Based on
-      description: If this is a fork of someone else's plugin, that plugin as `repo-id/addon-id`, or its id here. Leave empty otherwise.
+      description: Leave empty, unless this is a fork of someone else's plugin. For one published here, its id or name is enough; for one from another addon repository, put `repo-id/addon-id`.
     validations:
       required: false
 

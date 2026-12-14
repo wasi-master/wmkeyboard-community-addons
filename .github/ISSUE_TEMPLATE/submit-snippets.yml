@@ -61,7 +61,7 @@ body:
     id: based_on
     attributes:
       label: Based on
-      description: Filled in by the app when your snippet pack started from someone else's, as `repo-id/addon-id`. Leave it as it is.
+      description: Filled in by the app when your snippet pack started from someone else's; leave it as it is. Filling it in yourself? For one published here, its id or name is enough. For one from another addon repository, put `repo-id/addon-id`.
     validations:
       required: false
 

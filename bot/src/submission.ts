@@ -71,6 +71,33 @@ export interface SubmissionResult {
 	payload: Uint8Array | null;
 }
 
+/** This repository as people write it before a slash: its repo id, or its name on GitHub. */
+const OWN_PREFIXES = [`${REPO_ID}/`, 'wasi-master/wmkeyboard-community-addons/', 'wmkeyboard-community-addons/'];
+
+/** [answer] without backticks and without this repository's own prefix. */
+function localName(answer: string): string {
+	const bare = answer.replace(/^`|`$/g, '').trim();
+	const prefix = OWN_PREFIXES.find((p) => bare.toLowerCase().startsWith(p));
+	return prefix ? bare.slice(prefix.length) : bare;
+}
+
+/**
+ * The addon published here that a "Based on" answer names. The issue is opened
+ * in this repository, so its repo id goes without saying: the addon's id or
+ * name is enough, and the full `repo-id/addon-id` the app fills in works too.
+ */
+export function publishedHere(answer: string, published: Published[]): Published | undefined {
+	const local = localName(answer);
+	// Anything else with a slash names another repository.
+	if (!local || local.includes('/')) return undefined;
+	const lower = local.toLowerCase();
+	const byId = published.find((p) => p.meta.id.toLowerCase() === lower);
+	if (byId) return byId;
+	// Two addons may share a name; guessing would credit the wrong one.
+	const byName = published.filter((p) => p.meta.name.toLowerCase() === lower);
+	return byName.length === 1 ? byName[0] : undefined;
+}
+
 export async function evaluateSubmission(input: SubmissionInput): Promise<SubmissionResult> {
 	const { fields, issue } = input;
 	const checks: Check[] = [];
@@ -129,20 +156,18 @@ export async function evaluateSubmission(input: SubmissionInput): Promise<Submis
 
 	const basedOnAnswer = cleanLine(fields.based_on);
 	let basedOn: string | null = null;
-	// The id of an addon published here, typed by hand, names it as surely as
-	// the full `repo-id/addon-id` the app fills in.
-	const basedOnHere = input.published.find((p) => p.meta.id === basedOnAnswer);
+	const basedOnHere = publishedHere(basedOnAnswer, input.published);
 	if (basedOnAnswer) {
-		if (BASED_ON_PATTERN.test(basedOnAnswer)) {
-			basedOn = basedOnAnswer;
-			pass('Remix credit', `Based on \`${basedOn}\`.`);
-		} else if (basedOnHere) {
+		if (basedOnHere) {
 			basedOn = `${REPO_ID}/${basedOnHere.meta.id}`;
 			pass('Remix credit', `Based on \`${basedOnHere.meta.id}\` from this repository.`);
+		} else if (BASED_ON_PATTERN.test(basedOnAnswer) && (basedOnAnswer.startsWith(`${REPO_ID}/`) || localName(basedOnAnswer) === basedOnAnswer)) {
+			basedOn = basedOnAnswer;
+			pass('Remix credit', `Based on \`${basedOn}\`.`);
 		} else {
 			fail(
 				'Remix credit',
-				'"Based on" should look like `repo-id/addon-id`, as the app fills it in, or be the id of an addon published here. Clear it if you are unsure.',
+				`"Based on" names ${md(basedOnAnswer.slice(0, 48))}, which is not published here. For an addon from this repository, put its id or name; for one from another repository, \`repo-id/addon-id\`. Clear it if you are unsure.`,
 			);
 		}
 	}
