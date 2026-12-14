@@ -22,7 +22,10 @@
       "sha256": "ca4a2260ff7a522ee674b95f42295992cedd5c59ce6853689b613e0ede67cad7",
       "sizeBytes": 5916,
       "previews": [
-        "preview.png"
+        "preview.png",
+        "preview-tools.png",
+        "preview-clipboard.png",
+        "preview-editing.png"
       ],
       "license": "CC-BY-4.0",
       "basedOn": "com.wasimaster.wmkeyboard.community/mono-frosted-glass"
