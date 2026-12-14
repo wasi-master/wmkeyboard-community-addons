@@ -92,6 +92,7 @@ Its address is `https://github.com/wasi-master/wmkeyboard-community-addons`. You
 
 <table>
 <tr>
+<td valign="top" width="33%"><a href="addons/icon-packs/streamline-plump-gradient"><img src="addons/icon-packs/streamline-plump-gradient/preview.png" width="240" alt="" /></a><br><b>Streamline Plump Gradient</b><br><sub>by AshUchiha3 · CC-BY-4.0 · v1.0.0</sub></td>
 <td valign="top" width="33%"><a href="addons/icon-packs/pureline-icon-pack"><img src="addons/icon-packs/pureline-icon-pack/preview.png" width="240" alt="" /></a><br><b>Pureline Icon pack</b><br><sub>by Episode12 · CC-BY-4.0 · v1.0.0</sub></td>
 </tr>
 </table>
@@ -165,9 +166,10 @@ On a phone with WM Keyboard, these links go straight to the addon's page in the 
 | [Futo keyboard symbol layout](addons/layouts/futo-keyboard-symbol-layout) | layout | kochurmatha-cpu | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=futo-keyboard-symbol-layout) |
 | [quickedit\+gboard Symbols](addons/layouts/quickedit-gboard-symbols) | layout | xyz12344 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=quickedit-gboard-symbols) |
 | [Hindi / Marathi \(Devanagari\)](addons/layouts/hindi-marathi-devanagari) | layout | RamPawar7 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=hindi-marathi-devanagari) |
+| [Streamline Plump Gradient](addons/icon-packs/streamline-plump-gradient) | icon pack | AshUchiha3 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=streamline-plump-gradient) |
 | [Pureline Icon pack](addons/icon-packs/pureline-icon-pack) | icon pack | Episode12 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=pureline-icon-pack) |
 | [Quick Bill Pro](addons/plugins/quick-bill-pro) | plugin | mini-page | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=quick-bill-pro) |
 
 ---
 
-41 addons, indexed by [`wmkeyboard-repo.json`](wmkeyboard-repo.json) (raw: `https://raw.githubusercontent.com/wasi-master/wmkeyboard-community-addons/main/wmkeyboard-repo.json`). Each addon is published under the licence on its card; the bot and tooling under `bot/` are MIT. Names and descriptions are limited to 60 and 500 characters.
+42 addons, indexed by [`wmkeyboard-repo.json`](wmkeyboard-repo.json) (raw: `https://raw.githubusercontent.com/wasi-master/wmkeyboard-community-addons/main/wmkeyboard-repo.json`). Each addon is published under the licence on its card; the bot and tooling under `bot/` are MIT. Names and descriptions are limited to 60 and 500 characters.
