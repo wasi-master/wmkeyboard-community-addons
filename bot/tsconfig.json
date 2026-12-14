@@ -12,5 +12,5 @@
     "jsx": "react-jsx",
     "jsxImportSource": "preact"
   },
-  "include": ["src", "test", "quick/run.ts"]
+  "include": ["src", "test", "quick/run.ts", "quick/plugin.ts"]
 }

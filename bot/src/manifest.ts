@@ -116,7 +116,7 @@ export function buildReadme(published: Published[], repoSlug = DEFAULT_REPO_SLUG
 		if (!items.length) return `## ${title}\n\nNone yet. Be the first: [submit one](${repoUrl}/issues/new?template=${template}).\n`;
 		const cells = items.map((p) => {
 			const preview = p.meta.previews[0];
-			// Sound, snippet and vocabulary packs and plugins have nothing to draw; their card says what they are instead.
+			// Sound, snippet and vocabulary packs and plugins without a panel have nothing to draw; their card says what they are instead.
 			const img = preview ? `<img src="${p.dir}/${preview}" width="240" alt="" />` : `<sub>${md(p.meta.description.slice(0, 140))}</sub>`;
 			const credit = p.meta.basedOn ? `<br><sub>remix of ${md(p.meta.basedOn)}</sub>` : '';
 			return `<td valign="top" width="33%"><a href="${p.dir}">${img}</a><br><b>${md(p.meta.name)}</b><br><sub>by ${md(p.meta.submitter.login)} · ${p.meta.license} · v${p.meta.version}</sub>${credit}</td>`;

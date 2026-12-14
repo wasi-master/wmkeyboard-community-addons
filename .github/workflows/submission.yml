@@ -4,7 +4,7 @@
 #
 #   parse  (read)          read the form, decode the payload, check the rules
 #   quick  (read)          web store readers + KeyboardMock screenshot, ~1 min
-#   wmpy   (read)          a plugin instead: wmpy check and the plugin's tests
+#   wmpy   (read)          a plugin instead: wmpy check, its tests, and its panel's picture
 #   stage  (write)         push pending/<issue>/, post the quick sticky comment
 #   full   (read)          WM Keyboard's own importer and keyboard on the JVM
 #   final  (write)         swap in the JVM preview, final comment and label
@@ -227,6 +227,25 @@ jobs:
           OUT_DIR: ${{ runner.temp }}/quick
           WMPY: ${{ runner.temp }}/wmpy/bin/wmpy
         run: npx tsx src/cli/wmpy.ts
+
+      # The panel as `wmpy preview` draws it, light and dark. Only a picture:
+      # when it cannot be drawn the report above stands, with a note.
+      - name: Install a headless browser
+        continue-on-error: true
+        working-directory: bot
+        run: |
+          npx playwright install --with-deps --only-shell chromium
+          sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-cjk fonts-noto-color-emoji
+
+      - name: Draw its panel
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: bot
+        env:
+          RENDER_DIR: ${{ runner.temp }}/render
+          OUT_DIR: ${{ runner.temp }}/quick
+          WMPY: ${{ runner.temp }}/wmpy/bin/wmpy
+        run: npx tsx quick/plugin.ts
 
       - uses: actions/upload-artifact@v4
         if: always()

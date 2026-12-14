@@ -1,0 +1,115 @@
+# Draws the panels of plugins that are already published: ones from before
+# the plugin check drew them, or one whose picture needs taking again.
+# submission.yml does this for every new submission.
+#
+# As there, the job that runs a plugin holds no write permission; the one that
+# commits only copies the PNGs it left.
+name: Plugin previews
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Published plugin ids, separated by spaces, or "missing" for all without a preview
+        default: missing
+        required: true
+
+permissions: {}
+
+concurrency:
+  group: plugin-previews
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: bot/package-lock.json
+
+      - name: Install the bot and a headless browser
+        working-directory: bot
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx playwright install --with-deps --only-shell chromium
+          sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-cjk fonts-noto-color-emoji
+
+      - name: Pick the WM Keyboard release
+        id: ref
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PINNED: ${{ vars.WMKEYBOARD_REF }}
+        run: echo "ref=${PINNED:-$(gh release view --repo wasi-master/wmkeyboard --json tagName --jq .tagName)}" >> "$GITHUB_OUTPUT"
+
+      - name: Install wmpy
+        env:
+          WMPY_VERSION: ${{ vars.WMPY_VERSION }}
+          WMKEYBOARD_REF: ${{ steps.ref.outputs.ref }}
+          WMPY_DIR: ${{ runner.temp }}/wmpy
+        run: bash bot/scripts/install-wmpy.sh
+
+      - name: Draw the panels
+        working-directory: bot
+        env:
+          PLUGIN_IDS: ${{ inputs.ids }}
+          OUT_DIR: ${{ runner.temp }}/panels
+          WMPY: ${{ runner.temp }}/wmpy/bin/wmpy
+        run: npx tsx quick/plugin.ts
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: panels
+          path: ${{ runner.temp }}/panels/
+          if-no-files-found: ignore
+          retention-days: 7
+
+  commit:
+    needs: draw
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: bot/package-lock.json
+
+      - name: Install the bot
+        working-directory: bot
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: panels
+          path: ${{ runner.temp }}/panels
+
+      - name: Put them beside the plugins
+        working-directory: bot
+        env:
+          IMAGES_DIR: ${{ runner.temp }}/panels
+        run: npx tsx src/cli/previews.ts
+
+      - name: Commit if anything changed
+        run: |
+          git add -- addons README.md wmkeyboard-repo.json
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Draw plugin previews"
+          git push

@@ -85,6 +85,7 @@ On top of the form checks above:
 2. **The plugin id and version**: free or yours, kept on an update, three numbers, higher than the published one.
 3. **`wmpy check`**, the same check that runs in editors and in `wmpy publish`, with the app's own manifest rules.
 4. **`wmpy test`**, when the plugin has a `test.py` or a `tests/` folder. Tests run in wm-python's sandbox, in a job with no token and no write access.
+5. **A preview** of its panel, light and dark, as `wmpy preview` draws it. A plugin with no panel, or whose panel needs a server or a setting before it shows anything, is published without one.
 
 The comment then lists, for the reviewer and for you:
 
@@ -116,6 +117,8 @@ Comment on a submission:
 - `/approve` publishes it: the bot copies it into `addons/`, writes `meta.json`, regenerates `wmkeyboard-repo.json` and `README.md`, commits to `main` and closes the issue. It refuses while the preview is still rendering, and until the issue is labelled `ready`.
 - `/reject <reason>` closes it as not planned and quotes the reason.
 - `/rename <new-id>` checks it again under a different id.
+
+To take a published plugin's picture again, or for the first time, run the **Plugin previews** workflow with its id.
 
 Only accounts with write access can use them. The bot asks GitHub, so there is no list of names to keep up to date.
 
