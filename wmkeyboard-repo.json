@@ -891,6 +891,27 @@
       "license": "CC0-1.0"
     },
     {
+      "id": "typewise-hexxed",
+      "type": "layout",
+      "name": "typewise hexxed",
+      "version": "1.0.0",
+      "author": "kochurmatha-cpu",
+      "description": "for hex loving typewise sissy's",
+      "tags": [
+        "typewise",
+        "hex"
+      ],
+      "path": "addons/layouts/typewise-hexxed/layout.wmlayout.json",
+      "sha256": "700a3d2c8424f6748354ff50e23faafb5111b6995d1e4833b13993497bcacf2c",
+      "sizeBytes": 7450,
+      "previews": [
+        "addons/layouts/typewise-hexxed/preview.png",
+        "addons/layouts/typewise-hexxed/preview-dark.png",
+        "addons/layouts/typewise-hexxed/preview-shift.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "pureline-icon-pack",
       "type": "icon_pack",
       "name": "Pureline Icon pack",
