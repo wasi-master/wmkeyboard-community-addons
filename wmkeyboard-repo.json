@@ -709,6 +709,26 @@
       "basedOn": "com.wasimaster.wmkeyboard.community/mono-frosted-glass"
     },
     {
+      "id": "the-herta",
+      "type": "theme",
+      "name": "The Herta",
+      "version": "1.0.0",
+      "author": "quantumphysics789-debug",
+      "description": "The herta from HSR game. I hope u like it 💝",
+      "tags": [
+        "violet",
+        "hsr",
+        "game"
+      ],
+      "path": "addons/themes/the-herta/theme.wmtheme.json",
+      "sha256": "c267f3b666ed3a215b008f88cfa43cd9e3c8d2cbcdb31cab235a5aada4879de7",
+      "sizeBytes": 920210,
+      "previews": [
+        "addons/themes/the-herta/preview.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "futo-keyboard-symbol-layout",
       "type": "layout",
       "name": "Futo keyboard symbol layout",
