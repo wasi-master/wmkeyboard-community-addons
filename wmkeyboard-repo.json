@@ -798,6 +798,24 @@
       "license": "CC-BY-4.0"
     },
     {
+      "id": "danmoeum",
+      "type": "layout",
+      "name": "단모음 (Danmoeum) 에디션",
+      "version": "1.0.0",
+      "author": "hun-min",
+      "description": "ㅗ->ㅛ, ㅜ->ㅠ, ㅔ->ㅖ 더블탭으로 변경 안되는 버그 수정 및 기본 특수기호 추가",
+      "tags": [],
+      "path": "addons/layouts/danmoeum/layout.wmlayout.json",
+      "sha256": "e04d34d4feddc81b7794274851fb985160a3f6d1e7d7b9085a1ace17d29a9f2c",
+      "sizeBytes": 5973,
+      "previews": [
+        "addons/layouts/danmoeum/preview.png",
+        "addons/layouts/danmoeum/preview-dark.png",
+        "addons/layouts/danmoeum/preview-shift.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "futo-keyboard-symbol-layout",
       "type": "layout",
       "name": "Futo keyboard symbol layout",
