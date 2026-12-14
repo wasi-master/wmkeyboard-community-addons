@@ -354,6 +354,29 @@
       "license": "CC-BY-4.0"
     },
     {
+      "id": "miku-nakano",
+      "type": "theme",
+      "name": "Miku Nakano",
+      "version": "1.0.0",
+      "author": "MateusGamer4795",
+      "description": "Just a miku nakano theme",
+      "tags": [
+        "anime",
+        "girl",
+        "miku nakano"
+      ],
+      "path": "addons/themes/miku-nakano/theme.wmtheme.json",
+      "sha256": "93acd14c171b498cc8fffa403076aa47addf5ae34900e3eab365b18619c0cede",
+      "sizeBytes": 12280438,
+      "previews": [
+        "addons/themes/miku-nakano/preview.png",
+        "addons/themes/miku-nakano/preview-tools.png",
+        "addons/themes/miku-nakano/preview-clipboard.png",
+        "addons/themes/miku-nakano/preview-editing.png"
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
       "id": "mono-frosted-glass",
       "type": "theme",
       "name": "Mono Frosted Glass",
