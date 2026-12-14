@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #58",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/58"
+  },
+  "addons": [
+    {
+      "id": "streamline-plump-gradient",
+      "type": "icon_pack",
+      "name": "Streamline Plump Gradient",
+      "version": "1.0.0",
+      "author": "AshUchiha3",
+      "description": "Made with Streamline Icons, all credits to the original artist.",
+      "tags": [],
+      "path": "pack.wmicons",
+      "sha256": "9fb036abc5bbb9db33b8d1778b7e0856a21513cfe385def7bcd1351f497f189c",
+      "sizeBytes": 349422,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
