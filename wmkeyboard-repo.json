@@ -619,6 +619,31 @@
       "license": "CC-BY-4.0"
     },
     {
+      "id": "super-expressive",
+      "type": "theme",
+      "name": "Super Expressive",
+      "version": "1.0.0",
+      "author": "mini-page",
+      "description": "Expressive material you based theme",
+      "tags": [
+        "expressive",
+        "materail",
+        "theme you",
+        "dark",
+        "light"
+      ],
+      "path": "addons/themes/super-expressive/theme.wmtheme.json",
+      "sha256": "be9d90bec48a379def6a50425c40cfbd2dd880c16bb597f090ae5c481ba69f41",
+      "sizeBytes": 11542,
+      "previews": [
+        "addons/themes/super-expressive/preview.png",
+        "addons/themes/super-expressive/preview-tools.png",
+        "addons/themes/super-expressive/preview-clipboard.png",
+        "addons/themes/super-expressive/preview-editing.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "terminal-keyboard",
       "type": "theme",
       "name": "terminal keyboard",
