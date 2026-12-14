@@ -84,6 +84,9 @@
               "shiftLabel": "=",
               "longPress": [
                 "="
+              ],
+              "multitap": [
+                "ㅖ"
               ]
             }
           ],

@@ -2,7 +2,7 @@
   "id": "danmoeum",
   "type": "layout",
   "name": "단모음 (Danmoeum) 에디션",
-  "description": "ㅗ->ㅛ, ㅜ->ㅠ 안되는 버그 수정 및 기본 특수기호 추가",
+  "description": "ㅗ->ㅛ, ㅜ->ㅠ, ㅔ->ㅖ 더블탭으로 변경 안되는 버그 수정 및 기본 특수기호 추가",
   "tags": [],
   "license": "CC0-1.0",
   "basedOn": null,
@@ -14,8 +14,8 @@
   "issues": [
     66
   ],
-  "createdAt": "2026-12-05T01:43:53.569Z",
-  "updatedAt": "2026-12-05T01:43:53.569Z",
+  "createdAt": "2026-12-14T17:51:16.022Z",
+  "updatedAt": "2026-12-14T17:51:16.022Z",
   "previews": [
     "preview.png",
     "preview-dark.png"
