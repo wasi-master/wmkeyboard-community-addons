@@ -298,8 +298,11 @@ jobs:
 
   full:
     needs: [parse, stage]
+    # `!cancelled()` replaces the implied `success()`, which looks at every
+    # ancestor: `wmpy` is skipped for all but plugins, and that alone would
+    # skip this job and leave the issue labelled `rendering` for good.
     if: >-
-      needs.parse.outputs.ok == 'true' && needs.stage.result == 'success' && vars.FULL_RENDER != 'off' && needs.parse.outputs.type != 'plugin' &&
+      !cancelled() && needs.parse.outputs.ok == 'true' && needs.stage.result == 'success' && vars.FULL_RENDER != 'off' && needs.parse.outputs.type != 'plugin' &&
       contains(format(',{0},', vars.FULL_RENDER_TYPES || 'theme,layout'), format(',{0},', needs.parse.outputs.type))
     runs-on: ubuntu-latest
     timeout-minutes: 90
