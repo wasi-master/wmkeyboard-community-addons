@@ -20,5 +20,8 @@
   ],
   "createdAt": "2026-12-14T17:50:52.552Z",
   "updatedAt": "2026-12-14T17:50:52.552Z",
-  "previews": []
+  "previews": [
+    "preview.png",
+    "preview-dark.png"
+  ]
 }

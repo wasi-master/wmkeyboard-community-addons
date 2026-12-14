@@ -980,7 +980,10 @@
       "path": "addons/plugins/quick-bill-pro/plugin.wmplugin",
       "sha256": "1f05f79548a061babafba86b903a3647efa6f8ee0a8313976fcd3e89c5c1bf3f",
       "sizeBytes": 7963,
-      "previews": [],
+      "previews": [
+        "addons/plugins/quick-bill-pro/preview.png",
+        "addons/plugins/quick-bill-pro/preview-dark.png"
+      ],
       "license": "MIT"
     }
   ]

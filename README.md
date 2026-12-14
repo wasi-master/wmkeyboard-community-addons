@@ -118,7 +118,7 @@ None yet. Be the first: [submit one](https://github.com/wasi-master/wmkeyboard-c
 
 <table>
 <tr>
-<td valign="top" width="33%"><a href="addons/plugins/quick-bill-pro"><sub>Quick bill generator</sub></a><br><b>Quick Bill Pro</b><br><sub>by mini-page · MIT · v2.0.0</sub></td>
+<td valign="top" width="33%"><a href="addons/plugins/quick-bill-pro"><img src="addons/plugins/quick-bill-pro/preview.png" width="240" alt="" /></a><br><b>Quick Bill Pro</b><br><sub>by mini-page · MIT · v2.0.0</sub></td>
 </tr>
 </table>
 
