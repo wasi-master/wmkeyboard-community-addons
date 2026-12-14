@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #55",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/55"
+  },
+  "addons": [
+    {
+      "id": "bekl",
+      "type": "layout",
+      "name": "BEKL",
+      "version": "1.0.0",
+      "author": "terbora-core",
+      "description": "Enchanced Bulgarian BDS layout with historical Cyrillic letters, ѝ, € and @.",
+      "tags": [
+        "bulgarian",
+        "bds",
+        "cyrillic",
+        "bekl",
+        "bulgarian enchanced"
+      ],
+      "path": "layout.wmlayout.json",
+      "sha256": "63a0673caf6043ceeaa09ec2a3476f7798abf2cee897ae468a2aa0ee580a657b",
+      "sizeBytes": 5517,
+      "previews": [
+        "preview.png",
+        "preview-dark.png"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
