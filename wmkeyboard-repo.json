@@ -167,6 +167,28 @@
       "license": "CC0-1.0"
     },
     {
+      "id": "goth-rosed",
+      "type": "theme",
+      "name": "goth_rosed",
+      "version": "1.0.0",
+      "author": "cornelius-wizard",
+      "description": "gothic roses, kanged from pinterest",
+      "tags": [
+        "rose",
+        "bones"
+      ],
+      "path": "addons/themes/goth-rosed/theme.wmtheme.json",
+      "sha256": "eacfaa092ee42fc6edb511a7cedf0c1e503ff6bee35d868f2f269b36dc8a2d0d",
+      "sizeBytes": 2968635,
+      "previews": [
+        "addons/themes/goth-rosed/preview.png",
+        "addons/themes/goth-rosed/preview-tools.png",
+        "addons/themes/goth-rosed/preview-clipboard.png",
+        "addons/themes/goth-rosed/preview-editing.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "greyish-ash",
       "type": "theme",
       "name": "Greyish Ash",
