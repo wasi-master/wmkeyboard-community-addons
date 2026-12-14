@@ -797,6 +797,31 @@
       "license": "CC-BY-4.0"
     },
     {
+      "id": "swiftkey-with-default-press-and-hold",
+      "type": "layout",
+      "name": "swiftkey with default press and hold",
+      "version": "1.0.0",
+      "author": "kochurmatha-cpu",
+      "description": "for swifty sissy",
+      "tags": [],
+      "path": "addons/layouts/swiftkey-with-default-press-and-hold/layout.wmlayout.json",
+      "sha256": "8e3215161b780cd58b1b5501cd003fc5943e68b0373a6264a8e3693f1d1680a6",
+      "sizeBytes": 22927,
+      "previews": [
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-dark.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-shift.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-symbols.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-symbols2.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-number.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-phone.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-date.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-time.png",
+        "addons/layouts/swiftkey-with-default-press-and-hold/preview-datetime.png"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
       "id": "pureline-icon-pack",
       "type": "icon_pack",
       "name": "Pureline Icon pack",

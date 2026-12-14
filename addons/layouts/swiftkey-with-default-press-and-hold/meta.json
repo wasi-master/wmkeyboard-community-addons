@@ -1,0 +1,31 @@
+{
+  "id": "swiftkey-with-default-press-and-hold",
+  "type": "layout",
+  "name": "swiftkey with default press and hold",
+  "description": "for swifty sissy",
+  "tags": [],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "kochurmatha-cpu",
+    "id": 238144562
+  },
+  "issues": [
+    52
+  ],
+  "createdAt": "2026-12-14T17:50:38.064Z",
+  "updatedAt": "2026-12-14T17:50:38.064Z",
+  "previews": [
+    "preview.png",
+    "preview-dark.png",
+    "preview-shift.png",
+    "preview-symbols.png",
+    "preview-symbols2.png",
+    "preview-number.png",
+    "preview-phone.png",
+    "preview-date.png",
+    "preview-time.png",
+    "preview-datetime.png"
+  ]
+}
