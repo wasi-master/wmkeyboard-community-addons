@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC0-1.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`12-gboard`"
+    }
+  ],
+  "warnings": [],
+  "type": "layout",
+  "id": "12-gboard",
+  "isUpdate": false,
+  "name": "日本語12キー（Gboard的）",
+  "description": "a japanese 12-key layout replicating Gboard's 12-key layout!\n日本の12キーレイアウトで、Gboardの12キーレイアウトを再現!\n\n\"where is the language switch key?\" you may ask. press and hold the dakuten key, and there's the language switch key!\n「言語スイッチキーはどこにありますか?」尋ねることができます。濁点キーを押したり押したりして、言語スイッチキーがある！\n\n注意:このキーボードのレイアウト作成者は流暢な日本語話者ではなく、説明文に日本語テキストをWM Keyboardのオンデバイス翻訳で使用しています。日本語のテキストに誤りや矛盾が生じた場合、お詫び申し上げます。\n日本語と英語のテキストの間に矛盾が生じた場合は、英語のテキストを参照してください。",
+  "tags": [
+    "japanese",
+    "日本語",
+    "gboard",
+    "12 key",
+    "12 keys",
+    "12キー",
+    "１２キー"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "niirokuuu",
+    "id": 285033044
+  },
+  "issue": 59
+}
