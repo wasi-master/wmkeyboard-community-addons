@@ -748,6 +748,30 @@
       "license": "CC0-1.0"
     },
     {
+      "id": "bekl",
+      "type": "layout",
+      "name": "BEKL",
+      "version": "1.0.0",
+      "author": "terbora-core",
+      "description": "Enchanced Bulgarian BDS layout with historical Cyrillic letters, ѝ, € and @.",
+      "tags": [
+        "bulgarian",
+        "bds",
+        "cyrillic",
+        "bekl",
+        "bulgarian enchanced"
+      ],
+      "path": "addons/layouts/bekl/layout.wmlayout.json",
+      "sha256": "63a0673caf6043ceeaa09ec2a3476f7798abf2cee897ae468a2aa0ee580a657b",
+      "sizeBytes": 5517,
+      "previews": [
+        "addons/layouts/bekl/preview.png",
+        "addons/layouts/bekl/preview-dark.png",
+        "addons/layouts/bekl/preview-shift.png"
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
       "id": "futo-keyboard-symbol-layout",
       "type": "layout",
       "name": "Futo keyboard symbol layout",

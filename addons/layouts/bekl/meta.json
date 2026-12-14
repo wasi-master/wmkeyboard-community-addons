@@ -1,0 +1,30 @@
+{
+  "id": "bekl",
+  "type": "layout",
+  "name": "BEKL",
+  "description": "Enchanced Bulgarian BDS layout with historical Cyrillic letters, ѝ, € and @.",
+  "tags": [
+    "bulgarian",
+    "bds",
+    "cyrillic",
+    "bekl",
+    "bulgarian enchanced"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "terbora-core",
+    "id": 185821162
+  },
+  "issues": [
+    55
+  ],
+  "createdAt": "2026-12-14T18:14:52.711Z",
+  "updatedAt": "2026-12-14T18:14:52.711Z",
+  "previews": [
+    "preview.png",
+    "preview-dark.png",
+    "preview-shift.png"
+  ]
+}

@@ -78,11 +78,12 @@ Its address is `https://github.com/wasi-master/wmkeyboard-community-addons`. You
 
 <table>
 <tr>
+<td valign="top" width="33%"><a href="addons/layouts/bekl"><img src="addons/layouts/bekl/preview.png" width="240" alt="" /></a><br><b>BEKL</b><br><sub>by terbora-core · CC-BY-4.0 · v1.0.0</sub></td>
 <td valign="top" width="33%"><a href="addons/layouts/swiftkey-with-default-press-and-hold"><img src="addons/layouts/swiftkey-with-default-press-and-hold/preview.png" width="240" alt="" /></a><br><b>swiftkey with default press and hold</b><br><sub>by kochurmatha-cpu · CC0-1.0 · v1.0.0</sub></td>
 <td valign="top" width="33%"><a href="addons/layouts/futo-keyboard-symbol-layout"><img src="addons/layouts/futo-keyboard-symbol-layout/preview.png" width="240" alt="" /></a><br><b>Futo keyboard symbol layout</b><br><sub>by kochurmatha-cpu · CC0-1.0 · v1.0.0</sub></td>
-<td valign="top" width="33%"><a href="addons/layouts/quickedit-gboard-symbols"><img src="addons/layouts/quickedit-gboard-symbols/preview.png" width="240" alt="" /></a><br><b>quickedit\+gboard Symbols</b><br><sub>by xyz12344 · CC-BY-4.0 · v1.0.0</sub></td>
 </tr>
 <tr>
+<td valign="top" width="33%"><a href="addons/layouts/quickedit-gboard-symbols"><img src="addons/layouts/quickedit-gboard-symbols/preview.png" width="240" alt="" /></a><br><b>quickedit\+gboard Symbols</b><br><sub>by xyz12344 · CC-BY-4.0 · v1.0.0</sub></td>
 <td valign="top" width="33%"><a href="addons/layouts/hindi-marathi-devanagari"><img src="addons/layouts/hindi-marathi-devanagari/preview.png" width="240" alt="" /></a><br><b>Hindi / Marathi \(Devanagari\)</b><br><sub>by RamPawar7 · CC0-1.0 · v1.0.0</sub></td>
 </tr>
 </table>
@@ -159,6 +160,7 @@ On a phone with WM Keyboard, these links go straight to the addon's page in the 
 | [NOTHING Keyboard V1](addons/themes/nothing-keyboard-v1) | theme | MystiKitsu | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=nothing-keyboard-v1) |
 | [FROSTKEY](addons/themes/frostkey) | theme | PrncDENZ254KE | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=frostkey) |
 | [IoS Ash](addons/themes/ios-ash) | theme | AshUchiha3 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=ios-ash) |
+| [BEKL](addons/layouts/bekl) | layout | terbora-core | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=bekl) |
 | [swiftkey with default press and hold](addons/layouts/swiftkey-with-default-press-and-hold) | layout | kochurmatha-cpu | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=swiftkey-with-default-press-and-hold) |
 | [Futo keyboard symbol layout](addons/layouts/futo-keyboard-symbol-layout) | layout | kochurmatha-cpu | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=futo-keyboard-symbol-layout) |
 | [quickedit\+gboard Symbols](addons/layouts/quickedit-gboard-symbols) | layout | xyz12344 | [Open](https://wmkeyboard.app/open/?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-community-addons&id=quickedit-gboard-symbols) |
@@ -168,4 +170,4 @@ On a phone with WM Keyboard, these links go straight to the addon's page in the 
 
 ---
 
-40 addons, indexed by [`wmkeyboard-repo.json`](wmkeyboard-repo.json) (raw: `https://raw.githubusercontent.com/wasi-master/wmkeyboard-community-addons/main/wmkeyboard-repo.json`). Each addon is published under the licence on its card; the bot and tooling under `bot/` are MIT. Names and descriptions are limited to 60 and 500 characters.
+41 addons, indexed by [`wmkeyboard-repo.json`](wmkeyboard-repo.json) (raw: `https://raw.githubusercontent.com/wasi-master/wmkeyboard-community-addons/main/wmkeyboard-repo.json`). Each addon is published under the licence on its card; the bot and tooling under `bot/` are MIT. Names and descriptions are limited to 60 and 500 characters.
