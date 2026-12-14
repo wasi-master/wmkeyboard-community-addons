@@ -9,7 +9,7 @@
     "author": "WM Keyboard community",
     "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons",
     "icon": "icon.png",
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-14"
   },
   "addons": [
     {
@@ -379,6 +379,26 @@
         "addons/themes/nothing-keyboard-v1/preview-editing.png"
       ],
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "nothing-v1",
+      "type": "theme",
+      "name": "Nothing V1",
+      "version": "1.0.0",
+      "author": "MgPlug99",
+      "description": "theme",
+      "tags": [],
+      "path": "addons/themes/nothing-v1/theme.wmtheme.json",
+      "sha256": "6a71082f50edbec2859cafee39db7577a83faa82df46cfec7a3b0c552f5f380f",
+      "sizeBytes": 3781,
+      "previews": [
+        "addons/themes/nothing-v1/preview.png",
+        "addons/themes/nothing-v1/preview-tools.png",
+        "addons/themes/nothing-v1/preview-clipboard.png",
+        "addons/themes/nothing-v1/preview-editing.png"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "basedOn": "com.wasimaster.wmkeyboard.community/nothing-keyboard-v1"
     },
     {
       "id": "pastle-punk",
