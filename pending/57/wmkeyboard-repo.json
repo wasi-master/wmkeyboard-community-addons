@@ -31,7 +31,10 @@
       "sha256": "289703a5424418f8e89fedac3908c95cf4d4ae7494c69cc7e42335428a50b6b3",
       "sizeBytes": 35208,
       "previews": [
-        "preview.png"
+        "preview.png",
+        "preview-tools.png",
+        "preview-clipboard.png",
+        "preview-editing.png"
       ],
       "license": "CC-BY-4.0"
     }

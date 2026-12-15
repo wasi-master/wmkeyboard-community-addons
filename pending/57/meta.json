@@ -23,9 +23,12 @@
   "issues": [
     57
   ],
-  "createdAt": "2026-12-15T05:10:46.013Z",
-  "updatedAt": "2026-12-15T05:10:46.013Z",
+  "createdAt": "2026-12-15T05:31:07.630Z",
+  "updatedAt": "2026-12-15T05:31:07.630Z",
   "previews": [
-    "preview.png"
+    "preview.png",
+    "preview-tools.png",
+    "preview-clipboard.png",
+    "preview-editing.png"
   ]
 }
