@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #57",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/57"
+  },
+  "addons": [
+    {
+      "id": "amoled",
+      "type": "theme",
+      "name": "Amoled",
+      "version": "1.0.0",
+      "author": "GabOnstage",
+      "description": "Amoled series containing these colors:\nPurple\nRed\nOrange\nYellow\nGreen\nBlue\nIndigo",
+      "tags": [
+        "amoled",
+        "purple",
+        "red",
+        "orange",
+        "yellow",
+        "green",
+        "blue",
+        "indigo"
+      ],
+      "path": "theme.wmtheme.json",
+      "sha256": "289703a5424418f8e89fedac3908c95cf4d4ae7494c69cc7e42335428a50b6b3",
+      "sizeBytes": 35208,
+      "previews": [
+        "preview.png"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

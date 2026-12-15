@@ -1,0 +1,31 @@
+{
+  "id": "amoled",
+  "type": "theme",
+  "name": "Amoled",
+  "description": "Amoled series containing these colors:\nPurple\nRed\nOrange\nYellow\nGreen\nBlue\nIndigo",
+  "tags": [
+    "amoled",
+    "purple",
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "blue",
+    "indigo"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "GabOnstage",
+    "id": 161733554
+  },
+  "issues": [
+    57
+  ],
+  "createdAt": "2026-12-15T05:10:46.013Z",
+  "updatedAt": "2026-12-15T05:10:46.013Z",
+  "previews": [
+    "preview.png"
+  ]
+}

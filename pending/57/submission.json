@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC-BY-4.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`amoled`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "amoled",
+  "isUpdate": false,
+  "name": "Amoled",
+  "description": "Amoled series containing these colors:\nPurple\nRed\nOrange\nYellow\nGreen\nBlue\nIndigo",
+  "tags": [
+    "amoled",
+    "purple",
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "blue",
+    "indigo"
+  ],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "GabOnstage",
+    "id": 161733554
+  },
+  "issue": 57
+}
