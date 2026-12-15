@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC0-1.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "Updates `12-gboard` (now 1.0.0)."
+    }
+  ],
+  "warnings": [],
+  "type": "layout",
+  "id": "12-gboard",
+  "isUpdate": true,
+  "name": "日本語12キー（Gboard的）",
+  "description": "a japanese 12-key layout replicating Gboard's 12-key layout!\n日本の12キーレイアウトで、Gboardの12キーレイアウトを再現！\n\nsince version 0.6.7, the app lets a key change into the \"小゛゜\" key. in this version, the language key turns into that when you type a kana!\nバージョン0.6.7以降、アプリは「小゛゜」キーにキーを変更できます。 このバージョンでは、かなを入力すると言語キーがそれに変わります。\n\nenjoy the new update!\n新アップデートをお楽しみに！\n\n！注意！\n日本語のテキストのほとんどは、WMキーボードの組み込み翻訳者を使用して翻訳されました。 いかなる矛盾についての謝罪。",
+  "tags": [
+    "japanese",
+    "日本語",
+    "gboard",
+    "12 key",
+    "12 keys",
+    "12キー",
+    "１２キー"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "niirokuuu",
+    "id": 285033044
+  },
+  "issue": 84
+}

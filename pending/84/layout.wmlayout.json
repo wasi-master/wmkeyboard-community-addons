@@ -1,0 +1,192 @@
+{
+  "format": "wmkeyboard-layout",
+  "version": 1,
+  "layout": {
+    "id": "custom_1797363974194",
+    "name": "日本語12キー（Gboard的）",
+    "langId": "ja",
+    "composer": "ROMAJI",
+    "layers": {
+      "letters": {
+        "rows": [
+          [
+            {
+              "label": "",
+              "action": {
+                "type": "edit",
+                "op": "RETYPE_WORD"
+              }
+            },
+            {
+              "label": "あ",
+              "flick": {
+                "left": "い",
+                "up": "う",
+                "right": "え",
+                "down": "お"
+              }
+            },
+            {
+              "label": "か",
+              "flick": {
+                "left": "き",
+                "up": "く",
+                "right": "け",
+                "down": "こ"
+              }
+            },
+            {
+              "label": "さ",
+              "flick": {
+                "left": "し",
+                "up": "す",
+                "right": "せ",
+                "down": "そ"
+              }
+            },
+            {
+              "label": "⌫",
+              "action": {
+                "type": "delete"
+              }
+            }
+          ],
+          [
+            {
+              "label": "",
+              "action": {
+                "type": "send_key",
+                "keyCode": 21
+              }
+            },
+            {
+              "label": "た",
+              "flick": {
+                "left": "ち",
+                "up": "つ",
+                "right": "て",
+                "down": "と"
+              }
+            },
+            {
+              "label": "な",
+              "flick": {
+                "left": "に",
+                "up": "ぬ",
+                "right": "ね",
+                "down": "の"
+              }
+            },
+            {
+              "label": "は",
+              "flick": {
+                "left": "ひ",
+                "up": "ふ",
+                "right": "へ",
+                "down": "ほ"
+              }
+            },
+            {
+              "label": "",
+              "action": {
+                "type": "send_key",
+                "keyCode": 22
+              }
+            }
+          ],
+          [
+            {
+              "label": "😊",
+              "action": {
+                "type": "emoji"
+              }
+            },
+            {
+              "label": "ま",
+              "flick": {
+                "left": "み",
+                "up": "む",
+                "right": "め",
+                "down": "も"
+              }
+            },
+            {
+              "label": "や",
+              "flick": {
+                "left": "「",
+                "up": "ゆ",
+                "right": "」",
+                "down": "よ"
+              }
+            },
+            {
+              "label": "ら",
+              "flick": {
+                "left": "り",
+                "up": "る",
+                "right": "れ",
+                "down": "ろ"
+              }
+            },
+            {
+              "label": "␣",
+              "action": {
+                "type": "space"
+              }
+            }
+          ],
+          [
+            {
+              "label": "?123",
+              "action": {
+                "type": "symbols"
+              }
+            },
+            {
+              "label": "",
+              "action": {
+                "type": "tool",
+                "tool": "LANGUAGE"
+              },
+              "kanaVariantWhileComposing": true
+            },
+            {
+              "label": "わ",
+              "flick": {
+                "left": "を",
+                "up": "ん",
+                "right": "ー"
+              }
+            },
+            {
+              "label": "、",
+              "longPress": [
+                "「",
+                "」",
+                "『",
+                "』",
+                "・",
+                "〜",
+                "（",
+                "）"
+              ],
+              "hideHint": true,
+              "flick": {
+                "left": "。",
+                "up": "？",
+                "right": "！",
+                "down": "…"
+              }
+            },
+            {
+              "label": "⏎",
+              "action": {
+                "type": "enter"
+              }
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #84",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/84"
+  },
+  "addons": [
+    {
+      "id": "12-gboard",
+      "type": "layout",
+      "name": "日本語12キー（Gboard的）",
+      "version": "1.1.0",
+      "author": "niirokuuu",
+      "description": "a japanese 12-key layout replicating Gboard's 12-key layout!\n日本の12キーレイアウトで、Gboardの12キーレイアウトを再現！\n\nsince version 0.6.7, the app lets a key change into the \"小゛゜\" key. in this version, the language key turns into that when you type a kana!\nバージョン0.6.7以降、アプリは「小゛゜」キーにキーを変更できます。 このバージョンでは、かなを入力すると言語キーがそれに変わります。\n\nenjoy the new update!\n新アップデートをお楽しみに！\n\n！注意！\n日本語のテキストのほとんどは、WMキーボードの組み込み翻訳者を使用して翻訳されました。 いかなる矛盾についての謝罪。",
+      "tags": [
+        "japanese",
+        "日本語",
+        "gboard",
+        "12 key",
+        "12 keys",
+        "12キー",
+        "１２キー"
+      ],
+      "path": "layout.wmlayout.json",
+      "sha256": "a2d61ddda2eb8af2b7bb93ac5e0981b229f8c412b7b3651723e3c5d08c3dad0e",
+      "sizeBytes": 4421,
+      "previews": [
+        "preview.png",
+        "preview-dark.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}
