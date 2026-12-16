@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC0-1.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true,
+      "detail": "Read from the attached zip."
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`windows-phone-dark`"
+    }
+  ],
+  "warnings": [],
+  "type": "theme",
+  "id": "windows-phone-dark",
+  "isUpdate": false,
+  "name": "windows phone dark",
+  "description": "Windows phone style keyboard complete with sounds and font. Current accent color is blue but you may change it to a different color (change the popup accent color too if you do). I recommend Metrov launcher and it's apps to complete the look.",
+  "tags": [
+    "windows",
+    "to",
+    "windowsphone",
+    "metro",
+    "metroui"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "deulhadj",
+    "id": 369743811
+  },
+  "issue": 85
+}

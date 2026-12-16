@@ -1,0 +1,28 @@
+{
+  "id": "windows-phone-dark",
+  "type": "theme",
+  "name": "windows phone dark",
+  "description": "Windows phone style keyboard complete with sounds and font. Current accent color is blue but you may change it to a different color (change the popup accent color too if you do). I recommend Metrov launcher and it's apps to complete the look.",
+  "tags": [
+    "windows",
+    "to",
+    "windowsphone",
+    "metro",
+    "metroui"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "deulhadj",
+    "id": 369743811
+  },
+  "issues": [
+    85
+  ],
+  "createdAt": "2026-12-16T06:53:01.966Z",
+  "updatedAt": "2026-12-16T06:53:01.966Z",
+  "previews": [
+    "preview.png"
+  ]
+}
