@@ -1,0 +1,27 @@
+{
+  "id": "qwertz-umlaute",
+  "type": "layout",
+  "name": "QWERTZ + Umlaute",
+  "description": "German QWERTZ with Umlauts",
+  "tags": [
+    "qwertz",
+    "umlauts",
+    "umlaute"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "robNice",
+    "id": 211653138
+  },
+  "issues": [
+    86
+  ],
+  "createdAt": "2026-12-16T12:35:04.098Z",
+  "updatedAt": "2026-12-16T12:35:04.098Z",
+  "previews": [
+    "preview.png",
+    "preview-dark.png"
+  ]
+}

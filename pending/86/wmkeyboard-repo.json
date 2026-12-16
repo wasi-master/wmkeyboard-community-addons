@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #86",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/86"
+  },
+  "addons": [
+    {
+      "id": "qwertz-umlaute",
+      "type": "layout",
+      "name": "QWERTZ + Umlaute",
+      "version": "1.0.0",
+      "author": "robNice",
+      "description": "German QWERTZ with Umlauts",
+      "tags": [
+        "qwertz",
+        "umlauts",
+        "umlaute"
+      ],
+      "path": "layout.wmlayout.json",
+      "sha256": "4512fe74ff0d1f656e4c764c8f3cbda547793e6314ce12dd4d89a4d05b4ba4bc",
+      "sizeBytes": 5718,
+      "previews": [
+        "preview.png",
+        "preview-dark.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}
