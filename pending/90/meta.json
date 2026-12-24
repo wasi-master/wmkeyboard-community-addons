@@ -1,0 +1,22 @@
+{
+  "id": "babyblue",
+  "type": "theme",
+  "name": "BabyBlue",
+  "description": "Mlue",
+  "tags": [],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "arhsn",
+    "id": 373134387
+  },
+  "issues": [
+    90
+  ],
+  "createdAt": "2026-12-24T12:13:33.988Z",
+  "updatedAt": "2026-12-24T12:13:33.988Z",
+  "previews": [
+    "preview.png"
+  ]
+}
