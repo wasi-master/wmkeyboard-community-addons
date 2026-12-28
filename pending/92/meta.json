@@ -1,0 +1,22 @@
+{
+  "id": "deep-aurua",
+  "type": "theme",
+  "name": "deep aurua",
+  "description": "cool theme",
+  "tags": [],
+  "license": "CC-BY-4.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "mcking21212",
+    "id": 123221041
+  },
+  "issues": [
+    92
+  ],
+  "createdAt": "2026-12-28T12:10:27.452Z",
+  "updatedAt": "2026-12-28T12:10:27.452Z",
+  "previews": [
+    "preview.png"
+  ]
+}
