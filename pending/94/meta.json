@@ -1,0 +1,30 @@
+{
+  "id": "iske-imla-tatar-arabic-keyboard",
+  "type": "layout",
+  "name": "Iske Imla(Tatar Arabic keyboard)",
+  "description": "### Татар теленең имля-и кадим язу системасы\n\nБу төймәсар җәймәсе(урынлашуы) гарәп әбҗәден кулланып, **татар телендә** текст кертү өчен эшләнгән. Бу язу иске орфографиягә(имлягә) нигезләнгән традицион вә гомум татар язу системасын чагылдыра.\n\n### Tatar language Iske imla Arabic script keyboard\nThis keyboard layout is designed for entering text in the **Tatar language** using the **Arabic script.** This script represents the traditional Tatar writing system based on the old orthography.",
+  "tags": [
+    "tatar",
+    "oldtatar",
+    "татарча",
+    "farsi number",
+    "glide",
+    "tashkil"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "m-1-m-2m2-m-1",
+    "id": 361094276
+  },
+  "issues": [
+    94
+  ],
+  "createdAt": "2026-12-30T13:59:34.664Z",
+  "updatedAt": "2026-12-30T13:59:34.664Z",
+  "previews": [
+    "preview.png",
+    "preview-dark.png"
+  ]
+}
