@@ -30,7 +30,10 @@
       "sizeBytes": 19078,
       "previews": [
         "preview.png",
-        "preview-dark.png"
+        "preview-dark.png",
+        "preview-shift.png",
+        "preview-symbols.png",
+        "preview-numpad.png"
       ],
       "license": "CC0-1.0"
     }

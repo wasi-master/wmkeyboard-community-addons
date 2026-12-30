@@ -21,10 +21,13 @@
   "issues": [
     94
   ],
-  "createdAt": "2026-12-30T13:59:34.664Z",
-  "updatedAt": "2026-12-30T13:59:34.664Z",
+  "createdAt": "2026-12-30T14:17:38.373Z",
+  "updatedAt": "2026-12-30T14:17:38.373Z",
   "previews": [
     "preview.png",
-    "preview-dark.png"
+    "preview-dark.png",
+    "preview-shift.png",
+    "preview-symbols.png",
+    "preview-numpad.png"
   ]
 }
