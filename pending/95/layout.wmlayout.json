@@ -1,0 +1,997 @@
+{
+  "format": "wmkeyboard-layout",
+  "version": 1,
+  "layout": {
+    "id": "custom_1798634702260",
+    "name": "Iske Imla",
+    "langId": "tt",
+    "layers": {
+      "letters": {
+        "rows": [
+          [
+            {
+              "label": "ض",
+              "output": "ض",
+              "shiftLabel": "َ",
+              "longPress": [
+                "۱"
+              ],
+              "letters": "ض",
+              "shiftText": "َ"
+            },
+            {
+              "label": "ص",
+              "output": "ص",
+              "shiftLabel": "ً",
+              "longPress": [
+                "۲"
+              ],
+              "letters": "ص",
+              "shiftText": "ً"
+            },
+            {
+              "label": "ث",
+              "output": "ث",
+              "shiftLabel": "ُ",
+              "longPress": [
+                "۳"
+              ],
+              "letters": "ث",
+              "shiftText": "ُ"
+            },
+            {
+              "label": "ق",
+              "output": "ق",
+              "shiftLabel": "ٌ",
+              "longPress": [
+                "۴"
+              ],
+              "letters": "ق",
+              "shiftText": "ٌ"
+            },
+            {
+              "label": "ف",
+              "output": "ف",
+              "shiftLabel": "ِ",
+              "longPress": [
+                "۵"
+              ],
+              "letters": "ف",
+              "shiftText": "ِ"
+            },
+            {
+              "label": "غ",
+              "output": "غ",
+              "shiftLabel": "ٍ",
+              "longPress": [
+                "۶"
+              ],
+              "letters": "غ",
+              "shiftText": "ٍ"
+            },
+            {
+              "label": "ع",
+              "output": "ع",
+              "shiftLabel": "ْ",
+              "longPress": [
+                "۷"
+              ],
+              "letters": "ع",
+              "shiftText": "ْ"
+            },
+            {
+              "label": "ه",
+              "output": "ه",
+              "shiftLabel": "ّ",
+              "longPress": [
+                "ە",
+                "۸",
+                "ھ"
+              ],
+              "letters": "ه",
+              "shiftText": "ّ"
+            },
+            {
+              "label": "خ",
+              "output": "خ",
+              "shiftLabel": "ٰ",
+              "longPress": [
+                "۹"
+              ],
+              "letters": "خ",
+              "shiftText": "ٰ"
+            },
+            {
+              "label": "ح",
+              "output": "ح",
+              "shiftLabel": "ٓ",
+              "longPress": [
+                "۰"
+              ],
+              "letters": "ح",
+              "shiftText": "ٓ"
+            },
+            {
+              "label": "ج",
+              "output": "ج",
+              "shiftLabel": "ٖ",
+              "longPress": [
+                "چ"
+              ],
+              "letters": "ج",
+              "shiftText": "ٖ"
+            },
+            {
+              "label": "چ",
+              "output": "چ",
+              "shiftLabel": "×",
+              "letters": "چ",
+              "shiftText": "×"
+            },
+            {
+              "label": "⌫",
+              "action": {
+                "type": "delete"
+              }
+            }
+          ],
+          [
+            {
+              "label": "ش",
+              "output": "ش",
+              "longPress": [
+                "@"
+              ],
+              "letters": "ش"
+            },
+            {
+              "label": "س",
+              "output": "س",
+              "longPress": [
+                "#"
+              ],
+              "letters": "س"
+            },
+            {
+              "label": "ي",
+              "output": "ي",
+              "shiftLabel": "ى",
+              "longPress": [
+                {
+                  "label": "◌ٖ",
+                  "text": "ٖ"
+                },
+                "ئ",
+                "ی",
+                "$"
+              ],
+              "letters": "ي",
+              "shiftText": "ى"
+            },
+            {
+              "label": "ب",
+              "output": "ب",
+              "shiftLabel": "پ",
+              "longPress": [
+                "پ",
+                "_"
+              ],
+              "letters": "ب",
+              "shiftText": "پ"
+            },
+            {
+              "label": "ل",
+              "output": "ل",
+              "shiftLabel": "لا",
+              "longPress": [
+                "&",
+                "لأ",
+                "لإ",
+                "لآ"
+              ],
+              "letters": "ل",
+              "shiftText": "لا"
+            },
+            {
+              "label": "ا",
+              "output": "ا",
+              "shiftLabel": "آ",
+              "longPress": [
+                "-",
+                "أ",
+                "إ",
+                "ٱ"
+              ],
+              "letters": "ا",
+              "shiftText": "آ"
+            },
+            {
+              "label": "ت",
+              "output": "ت",
+              "longPress": [
+                "+"
+              ],
+              "letters": "ت"
+            },
+            {
+              "label": "ن",
+              "output": "ن",
+              "longPress": [
+                "(",
+                "ں"
+              ],
+              "letters": "ن"
+            },
+            {
+              "label": "م",
+              "output": "م",
+              "longPress": [
+                ")"
+              ],
+              "letters": "م"
+            },
+            {
+              "label": "ك",
+              "output": "ك",
+              "shiftLabel": "±",
+              "longPress": [
+                "گ",
+                "ڭ",
+                "ک",
+                "/"
+              ],
+              "letters": "ك",
+              "shiftText": "÷"
+            },
+            {
+              "label": "ط",
+              "output": "ط",
+              "shiftLabel": "ظ",
+              "longPress": [
+                "ظ",
+                "="
+              ],
+              "letters": "ط",
+              "shiftText": "ظ"
+            },
+            {
+              "label": "گ",
+              "output": "گ",
+              "letters": "گ"
+            }
+          ],
+          [
+            {
+              "label": "⇧",
+              "action": {
+                "type": "shift"
+              }
+            },
+            {
+              "label": "ذ",
+              "output": "ذ",
+              "longPress": [
+                "*"
+              ],
+              "letters": "ذ"
+            },
+            {
+              "label": "ء",
+              "output": "ء",
+              "shiftLabel": "ۋ",
+              "longPress": [
+                "ئ",
+                "ٔ",
+                "ٕ",
+                "أ",
+                "إ",
+                "ؤ",
+                "٪"
+              ],
+              "letters": "ء",
+              "shiftText": "ۋ"
+            },
+            {
+              "label": "د",
+              "output": "د",
+              "longPress": [
+                "\""
+              ],
+              "letters": "د"
+            },
+            {
+              "label": "ڭ",
+              "output": "ڭ",
+              "longPress": [
+                ":"
+              ],
+              "letters": "ڭ"
+            },
+            {
+              "label": "ر",
+              "output": "ر",
+              "longPress": [
+                "؛"
+              ],
+              "letters": "ر"
+            },
+            {
+              "label": "ة",
+              "output": "ة",
+              "shiftLabel": "ه",
+              "longPress": [
+                "ە",
+                "؟"
+              ],
+              "letters": "ة",
+              "shiftText": "ه"
+            },
+            {
+              "label": "و",
+              "output": "و",
+              "longPress": [
+                "ؤ",
+                "ۇ",
+                "ۆ",
+                "!"
+              ],
+              "letters": "و"
+            },
+            {
+              "label": "ز",
+              "output": "ز",
+              "shiftLabel": "ژ",
+              "longPress": [
+                "ژ",
+                "'"
+              ],
+              "letters": "ز",
+              "shiftText": "ژ"
+            },
+            {
+              "label": "ى",
+              "output": "ى",
+              "shiftLabel": "ي",
+              "longPress": [
+                "~"
+              ],
+              "letters": "ى",
+              "shiftText": "ي"
+            },
+            {
+              "label": "ۋ",
+              "output": "ۋ",
+              "shiftLabel": "ظ",
+              "letters": "ۋ",
+              "shiftText": "ظ"
+            },
+            {
+              "label": "⇧",
+              "action": {
+                "type": "shift"
+              }
+            }
+          ],
+          [
+            {
+              "label": "?123",
+              "action": {
+                "type": "symbols"
+              },
+              "width": 1.5
+            },
+            {
+              "label": "🌐",
+              "action": {
+                "type": "language_switch"
+              }
+            },
+            {
+              "label": "،",
+              "longPress": [
+                "؛",
+                ",",
+                "!",
+                "؟"
+              ],
+              "role": "Comma"
+            },
+            {
+              "label": " ",
+              "action": {
+                "type": "space"
+              },
+              "width": 5
+            },
+            {
+              "label": "¦",
+              "output": "‌",
+              "longPress": [
+                {
+                  "label": "NNBSP",
+                  "text": " "
+                },
+                {
+                  "label": "ZWJ",
+                  "text": "‍"
+                },
+                "ـ"
+              ]
+            },
+            {
+              "label": ".",
+              "longPress": [
+                "…",
+                "؟",
+                "!",
+                ":",
+                "؛",
+                "۔"
+              ],
+              "role": "Period"
+            },
+            {
+              "label": "⏎",
+              "action": {
+                "type": "enter"
+              },
+              "width": 1.5
+            }
+          ],
+          []
+        ],
+        "numberRow": [
+          {
+            "label": "۱",
+            "shiftLabel": " 1",
+            "longPress": [
+              "1",
+              "!"
+            ],
+            "shiftText": "1"
+          },
+          {
+            "label": "۲",
+            "shiftLabel": "2",
+            "longPress": [
+              "2",
+              "@"
+            ],
+            "shiftText": "2"
+          },
+          {
+            "label": "۳",
+            "shiftLabel": "3",
+            "longPress": [
+              "3",
+              "#"
+            ],
+            "shiftText": "3"
+          },
+          {
+            "label": "۴",
+            "shiftLabel": "4",
+            "longPress": [
+              "4",
+              "$"
+            ],
+            "shiftText": "4"
+          },
+          {
+            "label": "۵",
+            "shiftLabel": "5",
+            "longPress": [
+              "5",
+              "٪"
+            ],
+            "shiftText": "5"
+          },
+          {
+            "label": "۶",
+            "shiftLabel": "6",
+            "longPress": [
+              "6",
+              "^"
+            ],
+            "shiftText": "6"
+          },
+          {
+            "label": "۷",
+            "shiftLabel": "7",
+            "longPress": [
+              "7",
+              "&"
+            ],
+            "shiftText": "7"
+          },
+          {
+            "label": "۸",
+            "shiftLabel": "8",
+            "longPress": [
+              "8",
+              "*"
+            ],
+            "shiftText": "8"
+          },
+          {
+            "label": "۹",
+            "shiftLabel": "9",
+            "longPress": [
+              "9",
+              "("
+            ],
+            "shiftText": "9"
+          },
+          {
+            "label": "۰",
+            "shiftLabel": "0",
+            "longPress": [
+              "0",
+              ")"
+            ],
+            "shiftText": "0"
+          },
+          {
+            "label": "-",
+            "output": "-",
+            "shiftLabel": "_",
+            "shiftText": "_"
+          },
+          {
+            "label": "=",
+            "output": "=",
+            "shiftLabel": "+",
+            "shiftText": "+"
+          }
+        ],
+        "bottomRowAsLaidOut": true
+      },
+      "symbols": {
+        "rows": [
+          [
+            {
+              "label": "۱",
+              "longPress": [
+                "1"
+              ]
+            },
+            {
+              "label": "۲",
+              "longPress": [
+                "2"
+              ]
+            },
+            {
+              "label": "۳",
+              "longPress": [
+                "3"
+              ]
+            },
+            {
+              "label": "۴",
+              "longPress": [
+                "4"
+              ]
+            },
+            {
+              "label": "۵",
+              "longPress": [
+                "5"
+              ]
+            },
+            {
+              "label": "۶",
+              "longPress": [
+                "6"
+              ]
+            },
+            {
+              "label": "۷",
+              "longPress": [
+                "7"
+              ]
+            },
+            {
+              "label": "۸",
+              "longPress": [
+                "8"
+              ]
+            },
+            {
+              "label": "۹",
+              "longPress": [
+                "9"
+              ]
+            },
+            {
+              "label": "۰",
+              "longPress": [
+                "0"
+              ]
+            }
+          ],
+          [
+            {
+              "label": "@"
+            },
+            {
+              "label": "#"
+            },
+            {
+              "label": "$",
+              "longPress": [
+                "€",
+                "₽",
+                "₺",
+                "£"
+              ]
+            },
+            {
+              "label": "٪",
+              "longPress": [
+                "%",
+                "؉"
+              ]
+            },
+            {
+              "label": "&"
+            },
+            {
+              "label": "-",
+              "longPress": [
+                "–",
+                "—",
+                "_"
+              ]
+            },
+            {
+              "label": "+",
+              "longPress": [
+                "±"
+              ]
+            },
+            {
+              "label": "(",
+              "longPress": [
+                "[",
+                "{",
+                "﴾"
+              ]
+            },
+            {
+              "label": ")",
+              "longPress": [
+                "]",
+                "}",
+                "﴿"
+              ]
+            },
+            {
+              "label": "/",
+              "longPress": [
+                "\\",
+                "|"
+              ]
+            }
+          ],
+          [
+            {
+              "label": "*",
+              "longPress": [
+                "×",
+                "÷",
+                "٭"
+              ]
+            },
+            {
+              "label": "\""
+            },
+            {
+              "label": "'"
+            },
+            {
+              "label": ":"
+            },
+            {
+              "label": "؛",
+              "longPress": [
+                ";"
+              ]
+            },
+            {
+              "label": "!"
+            },
+            {
+              "label": "؟",
+              "longPress": [
+                "?"
+              ]
+            },
+            {
+              "label": "«",
+              "longPress": [
+                "<"
+              ]
+            },
+            {
+              "label": "»",
+              "longPress": [
+                ">"
+              ]
+            },
+            {
+              "label": "⌫",
+              "action": {
+                "type": "delete"
+              }
+            }
+          ],
+          [
+            {
+              "label": "ABC",
+              "action": {
+                "type": "letters"
+              },
+              "width": 1.5
+            },
+            {
+              "label": "🌐",
+              "action": {
+                "type": "language_switch"
+              }
+            },
+            {
+              "label": "،",
+              "longPress": [
+                "؛",
+                ",",
+                "!",
+                "؟"
+              ],
+              "role": "Comma"
+            },
+            {
+              "label": " ",
+              "action": {
+                "type": "space"
+              },
+              "width": 4
+            },
+            {
+              "label": ".",
+              "longPress": [
+                "…",
+                "؟",
+                "!",
+                ":",
+                "؛",
+                "۔"
+              ],
+              "role": "Period"
+            },
+            {
+              "label": "⏎",
+              "action": {
+                "type": "enter"
+              },
+              "width": 1.5
+            }
+          ]
+        ],
+        "bottomRowAsLaidOut": true
+      },
+      "panel_numpad": {
+        "rows": [
+          [
+            {
+              "label": "+",
+              "width": 0.75,
+              "longPress": [
+                "(",
+                ")"
+              ]
+            },
+            {
+              "label": "۱",
+              "width": 1.1
+            },
+            {
+              "label": "۲",
+              "width": 1.1
+            },
+            {
+              "label": "۳",
+              "width": 1.1
+            },
+            {
+              "label": "٪",
+              "width": 0.75
+            }
+          ],
+          [
+            {
+              "label": "-",
+              "width": 0.75,
+              "longPress": [
+                "^"
+              ]
+            },
+            {
+              "label": "۴",
+              "width": 1.1
+            },
+            {
+              "label": "۵",
+              "width": 1.1
+            },
+            {
+              "label": "۶",
+              "width": 1.1
+            },
+            {
+              "label": "␣",
+              "action": {
+                "type": "space"
+              },
+              "width": 0.75
+            }
+          ],
+          [
+            {
+              "label": "*",
+              "width": 0.75,
+              "longPress": [
+                "/",
+                "#"
+              ]
+            },
+            {
+              "label": "۷",
+              "width": 1.1
+            },
+            {
+              "label": "۸",
+              "width": 1.1
+            },
+            {
+              "label": "۹",
+              "width": 1.1
+            },
+            {
+              "label": "⌫",
+              "action": {
+                "type": "delete"
+              },
+              "width": 0.75
+            }
+          ],
+          [
+            {
+              "label": "ABC",
+              "action": {
+                "type": "letters"
+              },
+              "width": 0.73
+            },
+            {
+              "label": "!?#",
+              "action": {
+                "type": "layer",
+                "layer": "symbols"
+              },
+              "width": 0.59
+            },
+            {
+              "label": ",",
+              "width": 0.44,
+              "longPress": [
+                ";"
+              ]
+            },
+            {
+              "label": "۰",
+              "width": 1.28
+            },
+            {
+              "label": "=",
+              "width": 0.59
+            },
+            {
+              "label": ".",
+              "width": 0.44,
+              "longPress": [
+                ":"
+              ]
+            },
+            {
+              "label": "⏎",
+              "action": {
+                "type": "enter"
+              },
+              "width": 0.73
+            }
+          ]
+        ],
+        "rowHeights": [
+          1,
+          1,
+          1,
+          0.9
+        ]
+      },
+      "date": {
+        "rows": [
+          [
+            {
+              "label": "1"
+            },
+            {
+              "label": "2"
+            },
+            {
+              "label": "3"
+            },
+            {
+              "label": "/",
+              "longPress": [
+                ":"
+              ]
+            }
+          ],
+          [
+            {
+              "label": "4"
+            },
+            {
+              "label": "5"
+            },
+            {
+              "label": "6"
+            },
+            {
+              "label": "-"
+            }
+          ],
+          [
+            {
+              "label": "7"
+            },
+            {
+              "label": "8"
+            },
+            {
+              "label": "9"
+            },
+            {
+              "label": "⌫",
+              "action": {
+                "type": "delete"
+              }
+            }
+          ],
+          [
+            {
+              "label": "."
+            },
+            {
+              "label": "0"
+            },
+            {
+              "label": "ھ",
+              "output": "ھ"
+            },
+            {
+              "label": ","
+            },
+            {
+              "label": "⏎",
+              "action": {
+                "type": "enter"
+              }
+            }
+          ]
+        ]
+      }
+    }
+  }
+}
