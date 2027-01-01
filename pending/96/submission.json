@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "title": "Submission form",
+      "ok": true
+    },
+    {
+      "title": "Rights confirmed",
+      "ok": true
+    },
+    {
+      "title": "Name",
+      "ok": true
+    },
+    {
+      "title": "Description",
+      "ok": true
+    },
+    {
+      "title": "Tags",
+      "ok": true
+    },
+    {
+      "title": "License",
+      "ok": true,
+      "detail": "CC0-1.0"
+    },
+    {
+      "title": "Payload",
+      "ok": true
+    },
+    {
+      "title": "Addon id",
+      "ok": true,
+      "detail": "`zamanalif-2`"
+    }
+  ],
+  "warnings": [],
+  "type": "layout",
+  "id": "zamanalif-2",
+  "isUpdate": false,
+  "name": "Zamanälif-2",
+  "description": "Tatar Latin Alfabet",
+  "tags": [
+    "tatar",
+    "zamanalif2",
+    "tatarcha"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "submitter": {
+    "login": "m-1-m-2m2-m-1",
+    "id": 361094276
+  },
+  "issue": 96
+}

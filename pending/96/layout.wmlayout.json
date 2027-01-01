@@ -1,0 +1,454 @@
+{
+  "format": "wmkeyboard-layout",
+  "version": 1,
+  "layout": {
+    "id": "custom_1798836295735",
+    "name": "Zamanälif-2",
+    "langId": "tt",
+    "layers": {
+      "letters": {
+        "rows": [
+          [
+            {
+              "label": "q",
+              "longPress": [
+                "1",
+                "!",
+                "~"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "1",
+                "down_left": "!",
+                "down": "~"
+              }
+            },
+            {
+              "label": "w",
+              "longPress": [
+                "2",
+                "\"",
+                "^"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "2",
+                "down_left": "\"",
+                "down": "^"
+              }
+            },
+            {
+              "label": "e",
+              "longPress": [
+                "3",
+                "№",
+                "`"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "3",
+                "down_left": "№",
+                "down": "`"
+              }
+            },
+            {
+              "label": "r",
+              "longPress": [
+                "4",
+                ";",
+                "'"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "4",
+                "down_left": ";",
+                "down": "'"
+              }
+            },
+            {
+              "label": "t",
+              "longPress": [
+                "5",
+                "%",
+                "\\"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "5",
+                "down_left": "%",
+                "down": "\\"
+              }
+            },
+            {
+              "label": "y",
+              "longPress": [
+                "6",
+                ":",
+                "°"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "6",
+                "down_left": ":",
+                "down": "°"
+              }
+            },
+            {
+              "label": "u",
+              "longPress": [
+                "7",
+                "?",
+                "ü",
+                "«"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "7",
+                "down_left": "?",
+                "down_right": "ü",
+                "down": "«"
+              }
+            },
+            {
+              "label": "i",
+              "shiftLabel": "İ",
+              "longPress": [
+                "8",
+                "*",
+                "ı",
+                "»"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "8",
+                "down_left": "*",
+                "down_right": "ı",
+                "down": "»"
+              }
+            },
+            {
+              "label": "o",
+              "longPress": [
+                "9",
+                "(",
+                "ö",
+                "„"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "9",
+                "down_left": "(",
+                "down_right": "ö",
+                "down": "„"
+              }
+            },
+            {
+              "label": "p",
+              "longPress": [
+                "0",
+                ")",
+                "“"
+              ],
+              "hideHint": true,
+              "flick": {
+                "up_right": "0",
+                "down_left": ")",
+                "down": "“"
+              }
+            }
+          ],
+          [
+            {
+              "label": "",
+              "action": {
+                "type": "none"
+              },
+              "width": 0.5
+            },
+            {
+              "label": "a",
+              "longPress": [
+                "@",
+                "ä",
+                "€"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "@",
+                "down_right": "ä",
+                "down": "€"
+              }
+            },
+            {
+              "label": "s",
+              "longPress": [
+                "#",
+                "ş",
+                "₮"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "#",
+                "down_right": "ş",
+                "down": "₮"
+              }
+            },
+            {
+              "label": "d",
+              "longPress": [
+                "$",
+                "₽"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "$",
+                "down": "₽"
+              }
+            },
+            {
+              "label": "f",
+              "longPress": [
+                "&",
+                "©"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "&",
+                "down": "©"
+              }
+            },
+            {
+              "label": "g",
+              "longPress": [
+                "-",
+                "ğ",
+                "®"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "-",
+                "down_right": "ğ",
+                "down": "®"
+              }
+            },
+            {
+              "label": "h",
+              "longPress": [
+                "=",
+                "…"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "=",
+                "down": "…"
+              }
+            },
+            {
+              "label": "j",
+              "longPress": [
+                "/",
+                "—"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "/",
+                "down": "—"
+              }
+            },
+            {
+              "label": "k",
+              "longPress": [
+                "+",
+                "–"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "+",
+                "down": "–"
+              }
+            },
+            {
+              "label": "l",
+              "longPress": [
+                "_",
+                "•"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "_",
+                "down": "•"
+              }
+            },
+            {
+              "label": "",
+              "action": {
+                "type": "none"
+              },
+              "width": 0.5
+            }
+          ],
+          [
+            {
+              "label": "",
+              "action": {
+                "type": "shift"
+              },
+              "width": 1.5
+            },
+            {
+              "label": "z",
+              "longPress": [
+                "[",
+                "≤"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "[",
+                "down": "≤"
+              }
+            },
+            {
+              "label": "x",
+              "longPress": [
+                "]",
+                "≥"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "]",
+                "down": "≥"
+              }
+            },
+            {
+              "label": "c",
+              "longPress": [
+                "{",
+                "ç",
+                "≠"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "{",
+                "down_right": "ç",
+                "down": "≠"
+              }
+            },
+            {
+              "label": "v",
+              "longPress": [
+                "}",
+                "±"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "}",
+                "down": "±"
+              }
+            },
+            {
+              "label": "b",
+              "longPress": [
+                "<",
+                ","
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "<",
+                "down": ","
+              }
+            },
+            {
+              "label": "n",
+              "longPress": [
+                ">",
+                "ñ",
+                "."
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": ">",
+                "down_right": "ñ",
+                "down": "."
+              }
+            },
+            {
+              "label": "m",
+              "longPress": [
+                "|",
+                "’"
+              ],
+              "hideHint": true,
+              "flick": {
+                "down_left": "|",
+                "down": "’"
+              }
+            },
+            {
+              "label": "",
+              "action": {
+                "type": "delete"
+              },
+              "width": 1.5,
+              "flickActions": {
+                "up_right": {
+                  "action": {
+                    "type": "forward_delete"
+                  }
+                }
+              }
+            }
+          ],
+          [
+            {
+              "label": "?123",
+              "action": {
+                "type": "symbols"
+              },
+              "width": 1.5
+            },
+            {
+              "label": ",",
+              "longPress": [
+                "!",
+                "?"
+              ],
+              "role": "Comma"
+            },
+            {
+              "label": "🌐",
+              "action": {
+                "type": "language_switch"
+              }
+            },
+            {
+              "label": " ",
+              "action": {
+                "type": "space"
+              },
+              "width": 4
+            },
+            {
+              "label": ".",
+              "longPress": [
+                "…",
+                ",",
+                "?",
+                "!",
+                ":",
+                ";"
+              ],
+              "role": "Period"
+            },
+            {
+              "label": "⏎",
+              "action": {
+                "type": "enter"
+              },
+              "width": 1.5
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

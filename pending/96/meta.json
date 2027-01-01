@@ -1,0 +1,27 @@
+{
+  "id": "zamanalif-2",
+  "type": "layout",
+  "name": "Zamanälif-2",
+  "description": "Tatar Latin Alfabet",
+  "tags": [
+    "tatar",
+    "zamanalif2",
+    "tatarcha"
+  ],
+  "license": "CC0-1.0",
+  "basedOn": null,
+  "version": "1.0.0",
+  "submitter": {
+    "login": "m-1-m-2m2-m-1",
+    "id": 361094276
+  },
+  "issues": [
+    96
+  ],
+  "createdAt": "2027-01-01T20:49:44.775Z",
+  "updatedAt": "2027-01-01T20:49:44.775Z",
+  "previews": [
+    "preview.png",
+    "preview-dark.png"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/main/docs/addons/wmkeyboard-repo.schema.json",
+  "format": "wmkeyboard-repo",
+  "version": 1,
+  "repo": {
+    "id": "com.wasimaster.wmkeyboard.community.pending",
+    "name": "WM Keyboard Community: pending #96",
+    "description": "One submission waiting for review. Installs from here are trial copies; the published version comes from the community repository.",
+    "author": "WM Keyboard community",
+    "homepage": "https://github.com/wasi-master/wmkeyboard-community-addons/issues/96"
+  },
+  "addons": [
+    {
+      "id": "zamanalif-2",
+      "type": "layout",
+      "name": "Zamanälif-2",
+      "version": "1.0.0",
+      "author": "m-1-m-2m2-m-1",
+      "description": "Tatar Latin Alfabet",
+      "tags": [
+        "tatar",
+        "zamanalif2",
+        "tatarcha"
+      ],
+      "path": "layout.wmlayout.json",
+      "sha256": "e4f49c8bbafcd6d194816556810549c72b5e9acb926fc589062615487873f352",
+      "sizeBytes": 10573,
+      "previews": [
+        "preview.png",
+        "preview-dark.png"
+      ],
+      "license": "CC0-1.0"
+    }
+  ]
+}
